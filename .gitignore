@@ -1,0 +1,13 @@
+.env
+__pycache__/
+.venv/
+.ruff_cache/
+db.sqlite3
+.gradle/
+.cxx/
+build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore

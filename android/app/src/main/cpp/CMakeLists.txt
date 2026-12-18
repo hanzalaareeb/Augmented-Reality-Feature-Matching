@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(targetstudio LANGUAGES CXX)
+find_package(OpenCV REQUIRED CONFIG)
+add_library(targetstudio SHARED demo.cpp)
+target_compile_features(targetstudio PRIVATE cxx_std_17)
+target_include_directories(targetstudio PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../../../../../native")
+target_link_libraries(targetstudio PRIVATE OpenCV::opencv_java5 android jnigraphics)
