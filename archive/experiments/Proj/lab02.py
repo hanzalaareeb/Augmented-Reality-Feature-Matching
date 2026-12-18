@@ -1,9 +1,11 @@
+from pathlib import Path
 import cv2
 import numpy as np
 
+assets = Path(__file__).resolve().parents[3] / "assets"
 cap = cv2.VideoCapture(0)
 imgTarget = cv2.imread(
-    "C:/Users/khanh/Desktop/IITM/DSA_ry/D06ss/Agu/Proj/TargetImage.jpg"
+    str(assets / "images/wave.jpg")
 )
 # Check if image is loaded
 if imgTarget is None:

@@ -1,8 +1,10 @@
+from pathlib import Path
 import cv2
 import numpy as np
 
+assets = Path(__file__).resolve().parents[3] / "assets"
 cap = cv2.VideoCapture(0)
-imgTarget = cv2.imread("TargetImage.jpg")
+imgTarget = cv2.imread(str(assets / "images/wave.jpg"))
 myVid = cv2.VideoCapture("video.mp4")
 
 detection = False

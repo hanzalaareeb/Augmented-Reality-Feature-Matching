@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'dev.artracker.demo'
+    compileSdk 35
+    ndkVersion '27.0.12077973'
+    defaultConfig {
+        applicationId 'dev.artracker.demo'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+        ndk { abiFilters 'arm64-v8a', 'x86_64' }
+        externalNativeBuild { cmake { arguments '-DANDROID_STL=c++_shared', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON' } }
+    }
+    buildFeatures { prefab true }
+    buildTypes {
+        preview {
+            initWith release
+            signingConfig signingConfigs.debug
+            matchingFallbacks = ['release']
+        }
+    }
+    externalNativeBuild { cmake { path file('src/main/cpp/CMakeLists.txt'); version '3.22.1' } }
+    packaging { jniLibs { useLegacyPackaging true; pickFirsts += ['**/libc++_shared.so'] } }
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('demoAssets'))
+}
+
+def demoAssets = tasks.register('prepareDemoAssets', Sync) {
+    from('../../assets/images') { include 'chameleon.jpg', 'wave.jpg' }
+    from('../../assets/models') { include 'xfeat.onnx', 'XFeat-LICENSE' }
+    into(layout.buildDirectory.dir('demoAssets'))
+}
+tasks.named('preBuild').configure { dependsOn demoAssets }
+dependencies { implementation 'org.opencv:opencv:5.1.0' }

@@ -1,0 +1,2497 @@
+photo,blur_sigma_px,pose,tracker,corner_error_px,tracking_ms
+chameleon,0,0,ORB,1.3061,8.079
+chameleon,0,0,XFeat baseline,2.5587,63.529
+chameleon,0,0,XFeat tuned,0.7811,71.546
+chameleon,0,1,ORB,2.0964,9.160
+chameleon,0,1,XFeat baseline,21.5894,68.040
+chameleon,0,1,XFeat tuned,0.3889,81.645
+chameleon,0,2,ORB,2.1784,9.428
+chameleon,0,2,XFeat baseline,2.6804,62.527
+chameleon,0,2,XFeat tuned,0.5553,70.433
+chameleon,0,3,ORB,2.1593,7.441
+chameleon,0,3,XFeat baseline,7.4370,77.651
+chameleon,0,3,XFeat tuned,0.5955,85.119
+chameleon,0,4,ORB,3.2948,8.452
+chameleon,0,4,XFeat baseline,4.4022,58.402
+chameleon,0,4,XFeat tuned,0.4249,64.108
+chameleon,0,5,ORB,5.1920,7.022
+chameleon,0,5,XFeat baseline,5.3547,57.295
+chameleon,0,5,XFeat tuned,0.6791,66.286
+chameleon,0,6,ORB,2.4537,6.767
+chameleon,0,6,XFeat baseline,3.3651,52.670
+chameleon,0,6,XFeat tuned,0.5725,66.353
+chameleon,0,7,ORB,0.8918,8.830
+chameleon,0,7,XFeat baseline,6.0573,66.933
+chameleon,0,7,XFeat tuned,0.7732,82.647
+chameleon,0,8,ORB,4.3851,7.144
+chameleon,0,8,XFeat baseline,11.5692,52.072
+chameleon,0,8,XFeat tuned,0.7363,63.777
+chameleon,0,9,ORB,2.8505,6.429
+chameleon,0,9,XFeat baseline,4.9422,48.872
+chameleon,0,9,XFeat tuned,0.7942,61.808
+chameleon,0,10,ORB,5.8288,6.736
+chameleon,0,10,XFeat baseline,4.8680,51.697
+chameleon,0,10,XFeat tuned,0.9554,61.549
+chameleon,0,11,ORB,6.8444,6.826
+chameleon,0,11,XFeat baseline,6.9413,51.059
+chameleon,0,11,XFeat tuned,0.5235,67.579
+chameleon,0,12,ORB,1.8122,6.544
+chameleon,0,12,XFeat baseline,7.3859,49.660
+chameleon,0,12,XFeat tuned,0.4783,64.925
+chameleon,0,13,ORB,1.1853,7.353
+chameleon,0,13,XFeat baseline,7.4946,53.554
+chameleon,0,13,XFeat tuned,0.6838,65.672
+chameleon,0,14,ORB,3.8455,9.168
+chameleon,0,14,XFeat baseline,5.4402,51.672
+chameleon,0,14,XFeat tuned,0.4870,64.911
+chameleon,0,15,ORB,1.4366,7.212
+chameleon,0,15,XFeat baseline,7.9721,50.741
+chameleon,0,15,XFeat tuned,0.4579,60.705
+chameleon,1,0,ORB,1.4043,5.285
+chameleon,1,0,XFeat baseline,3.6866,51.096
+chameleon,1,0,XFeat tuned,0.5473,62.707
+chameleon,1,1,ORB,1.3454,5.333
+chameleon,1,1,XFeat baseline,4.6956,47.502
+chameleon,1,1,XFeat tuned,0.6816,63.930
+chameleon,1,2,ORB,1.0178,4.802
+chameleon,1,2,XFeat baseline,18.9341,46.735
+chameleon,1,2,XFeat tuned,0.5846,60.814
+chameleon,1,3,ORB,2.5425,4.930
+chameleon,1,3,XFeat baseline,21.7661,49.242
+chameleon,1,3,XFeat tuned,0.5790,76.647
+chameleon,1,4,ORB,3.7215,5.494
+chameleon,1,4,XFeat baseline,15.5991,49.166
+chameleon,1,4,XFeat tuned,0.5394,62.037
+chameleon,1,5,ORB,2.3540,5.999
+chameleon,1,5,XFeat baseline,3.4853,51.988
+chameleon,1,5,XFeat tuned,0.3716,71.692
+chameleon,1,6,ORB,3.3660,4.894
+chameleon,1,6,XFeat baseline,3.5929,46.227
+chameleon,1,6,XFeat tuned,0.5041,61.121
+chameleon,1,7,ORB,8.6771,5.285
+chameleon,1,7,XFeat baseline,17.1193,53.615
+chameleon,1,7,XFeat tuned,0.6194,59.986
+chameleon,1,8,ORB,2.4287,5.308
+chameleon,1,8,XFeat baseline,4.3680,50.408
+chameleon,1,8,XFeat tuned,0.4319,61.271
+chameleon,1,9,ORB,2.1273,5.023
+chameleon,1,9,XFeat baseline,9.5843,51.156
+chameleon,1,9,XFeat tuned,0.7186,65.357
+chameleon,1,10,ORB,1.0531,5.879
+chameleon,1,10,XFeat baseline,39.1305,48.010
+chameleon,1,10,XFeat tuned,1.0769,62.759
+chameleon,1,11,ORB,2.4525,5.525
+chameleon,1,11,XFeat baseline,7.9355,46.554
+chameleon,1,11,XFeat tuned,0.6739,63.752
+chameleon,1,12,ORB,1.3895,5.436
+chameleon,1,12,XFeat baseline,4.7307,51.866
+chameleon,1,12,XFeat tuned,0.4583,65.210
+chameleon,1,13,ORB,2.5977,5.083
+chameleon,1,13,XFeat baseline,3.5686,50.497
+chameleon,1,13,XFeat tuned,0.9487,61.129
+chameleon,1,14,ORB,3.1423,4.950
+chameleon,1,14,XFeat baseline,5.4202,48.880
+chameleon,1,14,XFeat tuned,0.8821,62.983
+chameleon,1,15,ORB,1.5790,5.149
+chameleon,1,15,XFeat baseline,4.5049,49.464
+chameleon,1,15,XFeat tuned,0.7589,64.494
+chameleon,2,0,ORB,4.5064,3.815
+chameleon,2,0,XFeat baseline,21.1245,45.451
+chameleon,2,0,XFeat tuned,1.0219,59.377
+chameleon,2,1,ORB,4.7928,4.189
+chameleon,2,1,XFeat baseline,45.9735,47.907
+chameleon,2,1,XFeat tuned,0.8958,56.560
+chameleon,2,2,ORB,7.3025,3.920
+chameleon,2,2,XFeat baseline,17.2427,48.212
+chameleon,2,2,XFeat tuned,0.7944,57.996
+chameleon,2,3,ORB,1.6727,3.818
+chameleon,2,3,XFeat baseline,15.9218,47.109
+chameleon,2,3,XFeat tuned,1.0030,57.045
+chameleon,2,4,ORB,5.2335,4.284
+chameleon,2,4,XFeat baseline,14.7508,47.067
+chameleon,2,4,XFeat tuned,0.9061,59.911
+chameleon,2,5,ORB,6.6197,3.748
+chameleon,2,5,XFeat baseline,22.9860,46.892
+chameleon,2,5,XFeat tuned,1.2032,59.068
+chameleon,2,6,ORB,11.9175,3.828
+chameleon,2,6,XFeat baseline,9.3550,46.839
+chameleon,2,6,XFeat tuned,1.6451,59.797
+chameleon,2,7,ORB,4.9200,3.709
+chameleon,2,7,XFeat baseline,41.7262,49.252
+chameleon,2,7,XFeat tuned,0.4649,58.448
+chameleon,2,8,ORB,11.3689,3.986
+chameleon,2,8,XFeat baseline,69.6049,48.118
+chameleon,2,8,XFeat tuned,0.5000,58.754
+chameleon,2,9,ORB,1.6546,4.103
+chameleon,2,9,XFeat baseline,59.7916,47.019
+chameleon,2,9,XFeat tuned,1.0598,59.962
+chameleon,2,10,ORB,4.3538,3.813
+chameleon,2,10,XFeat baseline,17.5934,51.069
+chameleon,2,10,XFeat tuned,0.9485,59.434
+chameleon,2,11,ORB,3.2546,3.915
+chameleon,2,11,XFeat baseline,13.4621,49.901
+chameleon,2,11,XFeat tuned,1.4088,54.515
+chameleon,2,12,ORB,5.5179,3.846
+chameleon,2,12,XFeat baseline,65.9146,50.432
+chameleon,2,12,XFeat tuned,1.2688,59.620
+chameleon,2,13,ORB,11.1119,3.788
+chameleon,2,13,XFeat baseline,16.2749,47.982
+chameleon,2,13,XFeat tuned,0.8884,57.511
+chameleon,2,14,ORB,4.4740,4.366
+chameleon,2,14,XFeat baseline,24.7641,49.551
+chameleon,2,14,XFeat tuned,0.6504,57.597
+chameleon,2,15,ORB,3.6403,4.119
+chameleon,2,15,XFeat baseline,144.2885,51.646
+chameleon,2,15,XFeat tuned,0.5471,56.927
+chameleon,3,0,ORB,17.1928,3.679
+chameleon,3,0,XFeat baseline,,48.737
+chameleon,3,0,XFeat tuned,1.6552,55.154
+chameleon,3,1,ORB,11.4919,3.692
+chameleon,3,1,XFeat baseline,,46.140
+chameleon,3,1,XFeat tuned,1.1747,52.825
+chameleon,3,2,ORB,10.6527,3.188
+chameleon,3,2,XFeat baseline,,47.162
+chameleon,3,2,XFeat tuned,1.8386,56.326
+chameleon,3,3,ORB,12.2302,4.325
+chameleon,3,3,XFeat baseline,,48.665
+chameleon,3,3,XFeat tuned,1.9058,57.822
+chameleon,3,4,ORB,14.2616,3.453
+chameleon,3,4,XFeat baseline,,50.754
+chameleon,3,4,XFeat tuned,3.0188,56.954
+chameleon,3,5,ORB,16.2272,3.342
+chameleon,3,5,XFeat baseline,,49.127
+chameleon,3,5,XFeat tuned,2.1353,58.024
+chameleon,3,6,ORB,10.6420,3.392
+chameleon,3,6,XFeat baseline,,47.755
+chameleon,3,6,XFeat tuned,1.3384,61.592
+chameleon,3,7,ORB,11.0030,3.808
+chameleon,3,7,XFeat baseline,,53.904
+chameleon,3,7,XFeat tuned,2.1805,56.921
+chameleon,3,8,ORB,6.8372,3.498
+chameleon,3,8,XFeat baseline,,50.699
+chameleon,3,8,XFeat tuned,1.5347,57.264
+chameleon,3,9,ORB,19.6577,4.002
+chameleon,3,9,XFeat baseline,,50.759
+chameleon,3,9,XFeat tuned,1.3093,55.634
+chameleon,3,10,ORB,8.0661,3.445
+chameleon,3,10,XFeat baseline,,47.321
+chameleon,3,10,XFeat tuned,1.9682,60.456
+chameleon,3,11,ORB,5.9088,3.498
+chameleon,3,11,XFeat baseline,,49.088
+chameleon,3,11,XFeat tuned,1.0374,60.956
+chameleon,3,12,ORB,6.7986,3.085
+chameleon,3,12,XFeat baseline,,46.717
+chameleon,3,12,XFeat tuned,2.0446,56.007
+chameleon,3,13,ORB,17.7485,4.110
+chameleon,3,13,XFeat baseline,,50.815
+chameleon,3,13,XFeat tuned,1.1644,57.435
+chameleon,3,14,ORB,5.9597,3.516
+chameleon,3,14,XFeat baseline,,49.310
+chameleon,3,14,XFeat tuned,3.1633,58.019
+chameleon,3,15,ORB,7.1269,3.336
+chameleon,3,15,XFeat baseline,,46.370
+chameleon,3,15,XFeat tuned,1.4975,54.033
+chameleon,4,0,ORB,7.8492,3.450
+chameleon,4,0,XFeat baseline,,48.469
+chameleon,4,0,XFeat tuned,3.1456,53.265
+chameleon,4,1,ORB,14.0411,3.354
+chameleon,4,1,XFeat baseline,,50.009
+chameleon,4,1,XFeat tuned,2.7088,56.308
+chameleon,4,2,ORB,19.2642,3.668
+chameleon,4,2,XFeat baseline,,51.918
+chameleon,4,2,XFeat tuned,3.6267,53.367
+chameleon,4,3,ORB,37.5679,3.310
+chameleon,4,3,XFeat baseline,,49.380
+chameleon,4,3,XFeat tuned,3.7089,65.531
+chameleon,4,4,ORB,25.9813,4.630
+chameleon,4,4,XFeat baseline,,48.106
+chameleon,4,4,XFeat tuned,3.4335,53.227
+chameleon,4,5,ORB,24.8229,3.718
+chameleon,4,5,XFeat baseline,,48.298
+chameleon,4,5,XFeat tuned,4.0680,55.210
+chameleon,4,6,ORB,34.5741,5.433
+chameleon,4,6,XFeat baseline,,57.433
+chameleon,4,6,XFeat tuned,3.9118,49.450
+chameleon,4,7,ORB,14.4963,5.005
+chameleon,4,7,XFeat baseline,,44.429
+chameleon,4,7,XFeat tuned,4.7650,55.333
+chameleon,4,8,ORB,16.8284,3.365
+chameleon,4,8,XFeat baseline,,46.599
+chameleon,4,8,XFeat tuned,1.9584,54.134
+chameleon,4,9,ORB,28.8493,3.347
+chameleon,4,9,XFeat baseline,,46.506
+chameleon,4,9,XFeat tuned,1.7910,51.188
+chameleon,4,10,ORB,13.1051,4.734
+chameleon,4,10,XFeat baseline,,44.842
+chameleon,4,10,XFeat tuned,2.9037,50.068
+chameleon,4,11,ORB,74.5337,3.704
+chameleon,4,11,XFeat baseline,,46.521
+chameleon,4,11,XFeat tuned,6.2474,49.854
+chameleon,4,12,ORB,9.0931,2.917
+chameleon,4,12,XFeat baseline,,44.253
+chameleon,4,12,XFeat tuned,2.9821,57.675
+chameleon,4,13,ORB,14.0125,3.661
+chameleon,4,13,XFeat baseline,,47.030
+chameleon,4,13,XFeat tuned,2.9391,57.282
+chameleon,4,14,ORB,12.1520,2.936
+chameleon,4,14,XFeat baseline,,45.906
+chameleon,4,14,XFeat tuned,2.8992,52.906
+chameleon,4,15,ORB,7.6917,3.113
+chameleon,4,15,XFeat baseline,,45.682
+chameleon,4,15,XFeat tuned,5.1317,52.132
+chameleon,5,0,ORB,115.7610,5.323
+chameleon,5,0,XFeat baseline,,45.569
+chameleon,5,0,XFeat tuned,4.0210,52.038
+chameleon,5,1,ORB,255.9202,7.425
+chameleon,5,1,XFeat baseline,,45.924
+chameleon,5,1,XFeat tuned,10.4688,50.014
+chameleon,5,2,ORB,46.7210,7.623
+chameleon,5,2,XFeat baseline,,45.992
+chameleon,5,2,XFeat tuned,6.0931,52.600
+chameleon,5,3,ORB,100.1373,4.423
+chameleon,5,3,XFeat baseline,,49.844
+chameleon,5,3,XFeat tuned,5.2874,52.439
+chameleon,5,4,ORB,74.8889,6.599
+chameleon,5,4,XFeat baseline,,49.549
+chameleon,5,4,XFeat tuned,6.2765,50.555
+chameleon,5,5,ORB,35.8953,4.204
+chameleon,5,5,XFeat baseline,,45.456
+chameleon,5,5,XFeat tuned,5.1711,52.377
+chameleon,5,6,ORB,31.7631,7.714
+chameleon,5,6,XFeat baseline,,43.644
+chameleon,5,6,XFeat tuned,5.4308,48.965
+chameleon,5,7,ORB,23.1043,5.338
+chameleon,5,7,XFeat baseline,,44.242
+chameleon,5,7,XFeat tuned,4.3483,51.416
+chameleon,5,8,ORB,20.8079,6.836
+chameleon,5,8,XFeat baseline,,48.696
+chameleon,5,8,XFeat tuned,6.1714,50.158
+chameleon,5,9,ORB,24.1292,4.033
+chameleon,5,9,XFeat baseline,,48.158
+chameleon,5,9,XFeat tuned,22.3606,53.439
+chameleon,5,10,ORB,105.8495,4.448
+chameleon,5,10,XFeat baseline,,45.765
+chameleon,5,10,XFeat tuned,6.9767,54.024
+chameleon,5,11,ORB,,5.864
+chameleon,5,11,XFeat baseline,,45.533
+chameleon,5,11,XFeat tuned,18.4482,51.796
+chameleon,5,12,ORB,21.7016,5.940
+chameleon,5,12,XFeat baseline,,47.574
+chameleon,5,12,XFeat tuned,1.8258,54.415
+chameleon,5,13,ORB,68.2511,3.978
+chameleon,5,13,XFeat baseline,,45.727
+chameleon,5,13,XFeat tuned,13.3690,50.104
+chameleon,5,14,ORB,1000.0976,4.157
+chameleon,5,14,XFeat baseline,,43.796
+chameleon,5,14,XFeat tuned,4.2430,49.721
+chameleon,5,15,ORB,130.5425,3.147
+chameleon,5,15,XFeat baseline,,47.717
+chameleon,5,15,XFeat tuned,15.5574,49.841
+chameleon,6,0,ORB,238.7755,22.658
+chameleon,6,0,XFeat baseline,,43.584
+chameleon,6,0,XFeat tuned,69.6714,50.052
+chameleon,6,1,ORB,246.1322,11.859
+chameleon,6,1,XFeat baseline,,45.465
+chameleon,6,1,XFeat tuned,4.8541,48.871
+chameleon,6,2,ORB,259.2845,10.896
+chameleon,6,2,XFeat baseline,,47.254
+chameleon,6,2,XFeat tuned,9.0186,48.744
+chameleon,6,3,ORB,284.6533,27.566
+chameleon,6,3,XFeat baseline,,45.682
+chameleon,6,3,XFeat tuned,,48.669
+chameleon,6,4,ORB,160.6376,6.495
+chameleon,6,4,XFeat baseline,,45.382
+chameleon,6,4,XFeat tuned,16.0141,48.035
+chameleon,6,5,ORB,242.6811,17.261
+chameleon,6,5,XFeat baseline,,43.463
+chameleon,6,5,XFeat tuned,48.1551,51.149
+chameleon,6,6,ORB,38.0344,12.380
+chameleon,6,6,XFeat baseline,,44.029
+chameleon,6,6,XFeat tuned,33.9869,49.923
+chameleon,6,7,ORB,245.3362,8.194
+chameleon,6,7,XFeat baseline,,45.479
+chameleon,6,7,XFeat tuned,12.8563,48.953
+chameleon,6,8,ORB,,27.039
+chameleon,6,8,XFeat baseline,,43.799
+chameleon,6,8,XFeat tuned,36.7720,49.731
+chameleon,6,9,ORB,,4.731
+chameleon,6,9,XFeat baseline,,45.084
+chameleon,6,9,XFeat tuned,49.6133,50.604
+chameleon,6,10,ORB,264.8076,5.002
+chameleon,6,10,XFeat baseline,,43.441
+chameleon,6,10,XFeat tuned,,48.269
+chameleon,6,11,ORB,,8.122
+chameleon,6,11,XFeat baseline,,47.775
+chameleon,6,11,XFeat tuned,24.6289,48.245
+chameleon,6,12,ORB,243.1154,10.703
+chameleon,6,12,XFeat baseline,,45.141
+chameleon,6,12,XFeat tuned,8.5242,49.483
+chameleon,6,13,ORB,,21.923
+chameleon,6,13,XFeat baseline,,46.542
+chameleon,6,13,XFeat tuned,32.1018,52.474
+chameleon,6,14,ORB,236.1419,5.638
+chameleon,6,14,XFeat baseline,,49.012
+chameleon,6,14,XFeat tuned,95.2947,51.809
+chameleon,6,15,ORB,277.9179,21.348
+chameleon,6,15,XFeat baseline,,44.653
+chameleon,6,15,XFeat tuned,90.1294,52.994
+chameleon,7,0,ORB,,3.369
+chameleon,7,0,XFeat baseline,,44.372
+chameleon,7,0,XFeat tuned,,48.759
+chameleon,7,1,ORB,259.5128,16.525
+chameleon,7,1,XFeat baseline,,45.990
+chameleon,7,1,XFeat tuned,,53.781
+chameleon,7,2,ORB,262.7510,6.617
+chameleon,7,2,XFeat baseline,,44.924
+chameleon,7,2,XFeat tuned,,47.895
+chameleon,7,3,ORB,252.1911,6.577
+chameleon,7,3,XFeat baseline,,44.421
+chameleon,7,3,XFeat tuned,,49.673
+chameleon,7,4,ORB,,2.779
+chameleon,7,4,XFeat baseline,,44.845
+chameleon,7,4,XFeat tuned,,49.762
+chameleon,7,5,ORB,,2.743
+chameleon,7,5,XFeat baseline,,44.409
+chameleon,7,5,XFeat tuned,,48.260
+chameleon,7,6,ORB,,2.730
+chameleon,7,6,XFeat baseline,,45.135
+chameleon,7,6,XFeat tuned,,48.234
+chameleon,7,7,ORB,,3.784
+chameleon,7,7,XFeat baseline,,48.801
+chameleon,7,7,XFeat tuned,,48.010
+chameleon,7,8,ORB,,2.855
+chameleon,7,8,XFeat baseline,,44.725
+chameleon,7,8,XFeat tuned,,49.157
+chameleon,7,9,ORB,259.7043,12.461
+chameleon,7,9,XFeat baseline,,46.725
+chameleon,7,9,XFeat tuned,,47.428
+chameleon,7,10,ORB,290.2014,8.681
+chameleon,7,10,XFeat baseline,,46.507
+chameleon,7,10,XFeat tuned,,52.096
+chameleon,7,11,ORB,,2.861
+chameleon,7,11,XFeat baseline,,49.249
+chameleon,7,11,XFeat tuned,,50.645
+chameleon,7,12,ORB,273.1504,6.432
+chameleon,7,12,XFeat baseline,,44.534
+chameleon,7,12,XFeat tuned,,48.320
+chameleon,7,13,ORB,,2.749
+chameleon,7,13,XFeat baseline,,45.680
+chameleon,7,13,XFeat tuned,,48.171
+chameleon,7,14,ORB,275.7256,9.638
+chameleon,7,14,XFeat baseline,,45.588
+chameleon,7,14,XFeat tuned,,48.392
+chameleon,7,15,ORB,265.1604,6.410
+chameleon,7,15,XFeat baseline,,44.503
+chameleon,7,15,XFeat tuned,,46.451
+chameleon,8,0,ORB,,1.249
+chameleon,8,0,XFeat baseline,,43.505
+chameleon,8,0,XFeat tuned,,46.621
+chameleon,8,1,ORB,,2.018
+chameleon,8,1,XFeat baseline,,45.393
+chameleon,8,1,XFeat tuned,,45.701
+chameleon,8,2,ORB,,1.786
+chameleon,8,2,XFeat baseline,,45.206
+chameleon,8,2,XFeat tuned,,48.470
+chameleon,8,3,ORB,,1.858
+chameleon,8,3,XFeat baseline,,45.966
+chameleon,8,3,XFeat tuned,,47.553
+chameleon,8,4,ORB,,1.249
+chameleon,8,4,XFeat baseline,,44.981
+chameleon,8,4,XFeat tuned,,45.865
+chameleon,8,5,ORB,,1.810
+chameleon,8,5,XFeat baseline,,44.479
+chameleon,8,5,XFeat tuned,,47.724
+chameleon,8,6,ORB,,1.262
+chameleon,8,6,XFeat baseline,,48.244
+chameleon,8,6,XFeat tuned,,46.955
+chameleon,8,7,ORB,,1.295
+chameleon,8,7,XFeat baseline,,44.370
+chameleon,8,7,XFeat tuned,,46.615
+chameleon,8,8,ORB,,1.928
+chameleon,8,8,XFeat baseline,,43.951
+chameleon,8,8,XFeat tuned,,49.355
+chameleon,8,9,ORB,,1.783
+chameleon,8,9,XFeat baseline,,46.913
+chameleon,8,9,XFeat tuned,,45.931
+chameleon,8,10,ORB,,1.800
+chameleon,8,10,XFeat baseline,,45.709
+chameleon,8,10,XFeat tuned,,54.788
+chameleon,8,11,ORB,,1.757
+chameleon,8,11,XFeat baseline,,45.965
+chameleon,8,11,XFeat tuned,,51.305
+chameleon,8,12,ORB,,1.287
+chameleon,8,12,XFeat baseline,,46.345
+chameleon,8,12,XFeat tuned,,50.569
+chameleon,8,13,ORB,,1.224
+chameleon,8,13,XFeat baseline,,43.866
+chameleon,8,13,XFeat tuned,,49.148
+chameleon,8,14,ORB,,1.257
+chameleon,8,14,XFeat baseline,,46.371
+chameleon,8,14,XFeat tuned,,47.585
+chameleon,8,15,ORB,,1.225
+chameleon,8,15,XFeat baseline,,47.397
+chameleon,8,15,XFeat tuned,,45.706
+chameleon,9,0,ORB,,1.220
+chameleon,9,0,XFeat baseline,,44.471
+chameleon,9,0,XFeat tuned,,56.709
+chameleon,9,1,ORB,,1.281
+chameleon,9,1,XFeat baseline,,48.269
+chameleon,9,1,XFeat tuned,,47.950
+chameleon,9,2,ORB,,1.235
+chameleon,9,2,XFeat baseline,,46.386
+chameleon,9,2,XFeat tuned,,50.115
+chameleon,9,3,ORB,,1.229
+chameleon,9,3,XFeat baseline,,43.996
+chameleon,9,3,XFeat tuned,,45.325
+chameleon,9,4,ORB,,1.227
+chameleon,9,4,XFeat baseline,,44.688
+chameleon,9,4,XFeat tuned,,47.671
+chameleon,9,5,ORB,,1.230
+chameleon,9,5,XFeat baseline,,44.135
+chameleon,9,5,XFeat tuned,,49.592
+chameleon,9,6,ORB,,1.224
+chameleon,9,6,XFeat baseline,,47.309
+chameleon,9,6,XFeat tuned,,49.670
+chameleon,9,7,ORB,,1.289
+chameleon,9,7,XFeat baseline,,44.333
+chameleon,9,7,XFeat tuned,,47.327
+chameleon,9,8,ORB,,1.226
+chameleon,9,8,XFeat baseline,,45.258
+chameleon,9,8,XFeat tuned,,49.324
+chameleon,9,9,ORB,,1.238
+chameleon,9,9,XFeat baseline,,49.074
+chameleon,9,9,XFeat tuned,,47.268
+chameleon,9,10,ORB,,1.231
+chameleon,9,10,XFeat baseline,,44.788
+chameleon,9,10,XFeat tuned,,47.440
+chameleon,9,11,ORB,,1.200
+chameleon,9,11,XFeat baseline,,47.871
+chameleon,9,11,XFeat tuned,,46.266
+chameleon,9,12,ORB,,1.258
+chameleon,9,12,XFeat baseline,,48.354
+chameleon,9,12,XFeat tuned,,45.222
+chameleon,9,13,ORB,,1.256
+chameleon,9,13,XFeat baseline,,44.210
+chameleon,9,13,XFeat tuned,,46.210
+chameleon,9,14,ORB,,1.238
+chameleon,9,14,XFeat baseline,,44.610
+chameleon,9,14,XFeat tuned,,45.604
+chameleon,9,15,ORB,,1.261
+chameleon,9,15,XFeat baseline,,45.037
+chameleon,9,15,XFeat tuned,,47.456
+chameleon,10,0,ORB,,1.263
+chameleon,10,0,XFeat baseline,,44.688
+chameleon,10,0,XFeat tuned,,45.945
+chameleon,10,1,ORB,,1.287
+chameleon,10,1,XFeat baseline,,44.415
+chameleon,10,1,XFeat tuned,,47.631
+chameleon,10,2,ORB,,1.241
+chameleon,10,2,XFeat baseline,,45.458
+chameleon,10,2,XFeat tuned,,44.658
+chameleon,10,3,ORB,,1.253
+chameleon,10,3,XFeat baseline,,44.837
+chameleon,10,3,XFeat tuned,,46.919
+chameleon,10,4,ORB,,1.237
+chameleon,10,4,XFeat baseline,,45.180
+chameleon,10,4,XFeat tuned,,46.534
+chameleon,10,5,ORB,,1.253
+chameleon,10,5,XFeat baseline,,45.857
+chameleon,10,5,XFeat tuned,,46.262
+chameleon,10,6,ORB,,1.219
+chameleon,10,6,XFeat baseline,,44.294
+chameleon,10,6,XFeat tuned,,46.612
+chameleon,10,7,ORB,,1.203
+chameleon,10,7,XFeat baseline,,44.228
+chameleon,10,7,XFeat tuned,,52.867
+chameleon,10,8,ORB,,1.257
+chameleon,10,8,XFeat baseline,,44.826
+chameleon,10,8,XFeat tuned,,47.978
+chameleon,10,9,ORB,,1.236
+chameleon,10,9,XFeat baseline,,47.676
+chameleon,10,9,XFeat tuned,,47.951
+chameleon,10,10,ORB,,1.210
+chameleon,10,10,XFeat baseline,,45.594
+chameleon,10,10,XFeat tuned,,48.093
+chameleon,10,11,ORB,,1.249
+chameleon,10,11,XFeat baseline,,45.476
+chameleon,10,11,XFeat tuned,,49.485
+chameleon,10,12,ORB,,1.262
+chameleon,10,12,XFeat baseline,,43.368
+chameleon,10,12,XFeat tuned,,47.060
+chameleon,10,13,ORB,,1.279
+chameleon,10,13,XFeat baseline,,46.678
+chameleon,10,13,XFeat tuned,,46.173
+chameleon,10,14,ORB,,1.247
+chameleon,10,14,XFeat baseline,,47.770
+chameleon,10,14,XFeat tuned,,50.052
+chameleon,10,15,ORB,,1.222
+chameleon,10,15,XFeat baseline,,47.031
+chameleon,10,15,XFeat tuned,,46.459
+chameleon,11,0,ORB,,1.257
+chameleon,11,0,XFeat baseline,,46.912
+chameleon,11,0,XFeat tuned,,45.476
+chameleon,11,1,ORB,,1.229
+chameleon,11,1,XFeat baseline,,44.840
+chameleon,11,1,XFeat tuned,,46.234
+chameleon,11,2,ORB,,1.261
+chameleon,11,2,XFeat baseline,,53.146
+chameleon,11,2,XFeat tuned,,53.012
+chameleon,11,3,ORB,,1.275
+chameleon,11,3,XFeat baseline,,51.809
+chameleon,11,3,XFeat tuned,,47.134
+chameleon,11,4,ORB,,1.276
+chameleon,11,4,XFeat baseline,,43.861
+chameleon,11,4,XFeat tuned,,47.152
+chameleon,11,5,ORB,,1.245
+chameleon,11,5,XFeat baseline,,44.196
+chameleon,11,5,XFeat tuned,,46.925
+chameleon,11,6,ORB,,1.219
+chameleon,11,6,XFeat baseline,,44.616
+chameleon,11,6,XFeat tuned,,49.973
+chameleon,11,7,ORB,,1.241
+chameleon,11,7,XFeat baseline,,47.549
+chameleon,11,7,XFeat tuned,,48.698
+chameleon,11,8,ORB,,1.248
+chameleon,11,8,XFeat baseline,,47.163
+chameleon,11,8,XFeat tuned,,47.088
+chameleon,11,9,ORB,,1.232
+chameleon,11,9,XFeat baseline,,47.896
+chameleon,11,9,XFeat tuned,,53.012
+chameleon,11,10,ORB,,1.256
+chameleon,11,10,XFeat baseline,,46.203
+chameleon,11,10,XFeat tuned,,48.085
+chameleon,11,11,ORB,,1.211
+chameleon,11,11,XFeat baseline,,46.318
+chameleon,11,11,XFeat tuned,,59.474
+chameleon,11,12,ORB,,1.507
+chameleon,11,12,XFeat baseline,,51.886
+chameleon,11,12,XFeat tuned,,52.976
+chameleon,11,13,ORB,,1.436
+chameleon,11,13,XFeat baseline,,46.230
+chameleon,11,13,XFeat tuned,,48.407
+chameleon,11,14,ORB,,1.251
+chameleon,11,14,XFeat baseline,,51.994
+chameleon,11,14,XFeat tuned,,52.945
+chameleon,11,15,ORB,,1.294
+chameleon,11,15,XFeat baseline,,52.057
+chameleon,11,15,XFeat tuned,,54.373
+chameleon,12,0,ORB,,1.266
+chameleon,12,0,XFeat baseline,,52.225
+chameleon,12,0,XFeat tuned,,50.874
+chameleon,12,1,ORB,,1.299
+chameleon,12,1,XFeat baseline,,52.045
+chameleon,12,1,XFeat tuned,,49.922
+chameleon,12,2,ORB,,1.244
+chameleon,12,2,XFeat baseline,,45.684
+chameleon,12,2,XFeat tuned,,46.967
+chameleon,12,3,ORB,,1.225
+chameleon,12,3,XFeat baseline,,46.486
+chameleon,12,3,XFeat tuned,,50.719
+chameleon,12,4,ORB,,1.241
+chameleon,12,4,XFeat baseline,,45.595
+chameleon,12,4,XFeat tuned,,51.309
+chameleon,12,5,ORB,,1.283
+chameleon,12,5,XFeat baseline,,47.789
+chameleon,12,5,XFeat tuned,,50.107
+chameleon,12,6,ORB,,1.231
+chameleon,12,6,XFeat baseline,,47.958
+chameleon,12,6,XFeat tuned,,48.549
+chameleon,12,7,ORB,,1.231
+chameleon,12,7,XFeat baseline,,46.012
+chameleon,12,7,XFeat tuned,,47.322
+chameleon,12,8,ORB,,1.214
+chameleon,12,8,XFeat baseline,,52.525
+chameleon,12,8,XFeat tuned,,45.367
+chameleon,12,9,ORB,,1.239
+chameleon,12,9,XFeat baseline,,46.745
+chameleon,12,9,XFeat tuned,,48.123
+chameleon,12,10,ORB,,1.289
+chameleon,12,10,XFeat baseline,,47.066
+chameleon,12,10,XFeat tuned,,48.210
+chameleon,12,11,ORB,,1.242
+chameleon,12,11,XFeat baseline,,44.739
+chameleon,12,11,XFeat tuned,,45.869
+chameleon,12,12,ORB,,1.228
+chameleon,12,12,XFeat baseline,,44.807
+chameleon,12,12,XFeat tuned,,48.435
+chameleon,12,13,ORB,,1.294
+chameleon,12,13,XFeat baseline,,45.388
+chameleon,12,13,XFeat tuned,,46.502
+chameleon,12,14,ORB,,1.257
+chameleon,12,14,XFeat baseline,,44.536
+chameleon,12,14,XFeat tuned,,45.539
+chameleon,12,15,ORB,,1.234
+chameleon,12,15,XFeat baseline,,44.110
+chameleon,12,15,XFeat tuned,,45.355
+wave,0,0,ORB,2.8476,9.240
+wave,0,0,XFeat baseline,2.1170,55.081
+wave,0,0,XFeat tuned,1.0261,61.731
+wave,0,1,ORB,3.7958,8.986
+wave,0,1,XFeat baseline,0.8016,53.425
+wave,0,1,XFeat tuned,1.1956,58.745
+wave,0,2,ORB,2.0034,9.207
+wave,0,2,XFeat baseline,1.7306,53.830
+wave,0,2,XFeat tuned,0.8011,62.023
+wave,0,3,ORB,1.1504,9.748
+wave,0,3,XFeat baseline,4.2629,55.878
+wave,0,3,XFeat tuned,1.3553,62.662
+wave,0,4,ORB,1.1952,8.696
+wave,0,4,XFeat baseline,1.1179,55.044
+wave,0,4,XFeat tuned,1.9248,61.163
+wave,0,5,ORB,2.9900,9.228
+wave,0,5,XFeat baseline,2.9401,57.782
+wave,0,5,XFeat tuned,1.4352,60.038
+wave,0,6,ORB,2.2363,8.882
+wave,0,6,XFeat baseline,1.5742,52.891
+wave,0,6,XFeat tuned,1.8183,62.343
+wave,0,7,ORB,2.2471,9.158
+wave,0,7,XFeat baseline,1.1503,53.447
+wave,0,7,XFeat tuned,1.0315,61.007
+wave,0,8,ORB,2.6694,9.043
+wave,0,8,XFeat baseline,2.5208,55.427
+wave,0,8,XFeat tuned,1.2876,60.109
+wave,0,9,ORB,4.9484,8.817
+wave,0,9,XFeat baseline,1.6965,53.113
+wave,0,9,XFeat tuned,1.1910,60.067
+wave,0,10,ORB,1.5039,8.940
+wave,0,10,XFeat baseline,0.5745,51.713
+wave,0,10,XFeat tuned,1.3922,59.547
+wave,0,11,ORB,4.2113,9.516
+wave,0,11,XFeat baseline,1.8617,52.575
+wave,0,11,XFeat tuned,0.7346,60.091
+wave,0,12,ORB,1.0582,9.073
+wave,0,12,XFeat baseline,2.3264,59.874
+wave,0,12,XFeat tuned,1.1583,63.747
+wave,0,13,ORB,3.1916,9.434
+wave,0,13,XFeat baseline,1.0747,62.078
+wave,0,13,XFeat tuned,1.4896,71.022
+wave,0,14,ORB,1.2287,9.500
+wave,0,14,XFeat baseline,1.2211,56.988
+wave,0,14,XFeat tuned,1.0581,63.420
+wave,0,15,ORB,1.4480,9.863
+wave,0,15,XFeat baseline,1.9595,59.335
+wave,0,15,XFeat tuned,1.0519,76.701
+wave,1,0,ORB,3.0608,8.681
+wave,1,0,XFeat baseline,1.6674,58.191
+wave,1,0,XFeat tuned,1.1148,66.774
+wave,1,1,ORB,1.0442,10.935
+wave,1,1,XFeat baseline,2.5723,53.827
+wave,1,1,XFeat tuned,0.9510,63.297
+wave,1,2,ORB,9.5163,9.164
+wave,1,2,XFeat baseline,1.0002,58.639
+wave,1,2,XFeat tuned,1.5614,64.013
+wave,1,3,ORB,1.9938,8.598
+wave,1,3,XFeat baseline,2.6393,53.465
+wave,1,3,XFeat tuned,1.5858,61.469
+wave,1,4,ORB,0.9609,9.041
+wave,1,4,XFeat baseline,1.5116,54.262
+wave,1,4,XFeat tuned,1.4328,61.956
+wave,1,5,ORB,1.5420,8.566
+wave,1,5,XFeat baseline,3.4892,53.903
+wave,1,5,XFeat tuned,1.6005,59.080
+wave,1,6,ORB,4.7347,8.971
+wave,1,6,XFeat baseline,3.7872,51.572
+wave,1,6,XFeat tuned,1.2404,61.490
+wave,1,7,ORB,2.3095,8.725
+wave,1,7,XFeat baseline,7.7983,52.189
+wave,1,7,XFeat tuned,1.9203,58.874
+wave,1,8,ORB,4.5113,8.557
+wave,1,8,XFeat baseline,6.5957,53.636
+wave,1,8,XFeat tuned,1.1048,59.392
+wave,1,9,ORB,10.8298,8.810
+wave,1,9,XFeat baseline,3.1121,52.286
+wave,1,9,XFeat tuned,0.8904,60.594
+wave,1,10,ORB,0.5367,8.652
+wave,1,10,XFeat baseline,5.9917,52.053
+wave,1,10,XFeat tuned,1.3529,62.270
+wave,1,11,ORB,8.4041,8.878
+wave,1,11,XFeat baseline,1.3275,52.405
+wave,1,11,XFeat tuned,1.0925,60.662
+wave,1,12,ORB,0.6767,9.215
+wave,1,12,XFeat baseline,4.7023,55.282
+wave,1,12,XFeat tuned,1.0642,61.341
+wave,1,13,ORB,4.3669,9.015
+wave,1,13,XFeat baseline,1.1032,57.454
+wave,1,13,XFeat tuned,1.1423,63.870
+wave,1,14,ORB,0.4834,8.757
+wave,1,14,XFeat baseline,1.1205,53.556
+wave,1,14,XFeat tuned,1.1900,60.659
+wave,1,15,ORB,0.9373,8.938
+wave,1,15,XFeat baseline,3.2566,54.277
+wave,1,15,XFeat tuned,1.0991,60.772
+wave,2,0,ORB,2.1491,8.462
+wave,2,0,XFeat baseline,3.0477,53.039
+wave,2,0,XFeat tuned,2.0886,58.471
+wave,2,1,ORB,4.0768,9.126
+wave,2,1,XFeat baseline,4.0727,51.930
+wave,2,1,XFeat tuned,1.4587,63.600
+wave,2,2,ORB,1.7654,8.318
+wave,2,2,XFeat baseline,2.1977,49.739
+wave,2,2,XFeat tuned,0.9636,61.883
+wave,2,3,ORB,0.8032,8.139
+wave,2,3,XFeat baseline,6.3480,49.533
+wave,2,3,XFeat tuned,1.7292,59.884
+wave,2,4,ORB,2.2388,8.643
+wave,2,4,XFeat baseline,15.6009,51.736
+wave,2,4,XFeat tuned,1.5583,62.712
+wave,2,5,ORB,3.6535,8.150
+wave,2,5,XFeat baseline,2.8966,53.298
+wave,2,5,XFeat tuned,1.5133,61.772
+wave,2,6,ORB,7.9071,8.859
+wave,2,6,XFeat baseline,11.4690,50.595
+wave,2,6,XFeat tuned,1.7843,62.037
+wave,2,7,ORB,3.3844,7.756
+wave,2,7,XFeat baseline,8.1445,52.950
+wave,2,7,XFeat tuned,2.0192,62.861
+wave,2,8,ORB,2.4825,8.203
+wave,2,8,XFeat baseline,4.3412,50.038
+wave,2,8,XFeat tuned,1.5941,60.623
+wave,2,9,ORB,9.3236,8.523
+wave,2,9,XFeat baseline,1.3761,52.211
+wave,2,9,XFeat tuned,1.5746,59.736
+wave,2,10,ORB,2.1553,8.161
+wave,2,10,XFeat baseline,5.6050,53.618
+wave,2,10,XFeat tuned,1.4431,62.677
+wave,2,11,ORB,1.6608,9.115
+wave,2,11,XFeat baseline,5.8710,50.827
+wave,2,11,XFeat tuned,1.2729,63.097
+wave,2,12,ORB,2.8113,7.900
+wave,2,12,XFeat baseline,6.7341,50.406
+wave,2,12,XFeat tuned,2.4102,60.841
+wave,2,13,ORB,2.0641,7.820
+wave,2,13,XFeat baseline,1.5636,52.160
+wave,2,13,XFeat tuned,1.6732,61.308
+wave,2,14,ORB,4.9417,7.951
+wave,2,14,XFeat baseline,10.4363,49.485
+wave,2,14,XFeat tuned,1.5134,66.482
+wave,2,15,ORB,9.1015,8.431
+wave,2,15,XFeat baseline,23.0855,52.986
+wave,2,15,XFeat tuned,1.2785,59.441
+wave,3,0,ORB,2.9487,6.187
+wave,3,0,XFeat baseline,,47.657
+wave,3,0,XFeat tuned,1.5358,58.886
+wave,3,1,ORB,4.9264,6.306
+wave,3,1,XFeat baseline,,46.162
+wave,3,1,XFeat tuned,1.4273,60.335
+wave,3,2,ORB,8.5337,6.239
+wave,3,2,XFeat baseline,,50.503
+wave,3,2,XFeat tuned,2.2280,57.676
+wave,3,3,ORB,3.9491,5.943
+wave,3,3,XFeat baseline,,46.657
+wave,3,3,XFeat tuned,1.2588,58.827
+wave,3,4,ORB,5.7573,6.161
+wave,3,4,XFeat baseline,,47.955
+wave,3,4,XFeat tuned,1.7293,58.113
+wave,3,5,ORB,10.4573,6.407
+wave,3,5,XFeat baseline,,47.518
+wave,3,5,XFeat tuned,2.0266,58.285
+wave,3,6,ORB,7.6641,5.811
+wave,3,6,XFeat baseline,,48.146
+wave,3,6,XFeat tuned,1.9988,58.426
+wave,3,7,ORB,15.5186,6.359
+wave,3,7,XFeat baseline,,47.613
+wave,3,7,XFeat tuned,1.6270,57.341
+wave,3,8,ORB,4.6596,5.950
+wave,3,8,XFeat baseline,,46.939
+wave,3,8,XFeat tuned,1.8908,60.339
+wave,3,9,ORB,3.3750,6.075
+wave,3,9,XFeat baseline,,49.826
+wave,3,9,XFeat tuned,1.6933,64.428
+wave,3,10,ORB,3.7279,7.369
+wave,3,10,XFeat baseline,,50.245
+wave,3,10,XFeat tuned,1.7460,61.321
+wave,3,11,ORB,7.8996,6.185
+wave,3,11,XFeat baseline,,50.291
+wave,3,11,XFeat tuned,2.0681,67.987
+wave,3,12,ORB,9.9890,7.852
+wave,3,12,XFeat baseline,7.8060,50.941
+wave,3,12,XFeat tuned,2.8932,63.357
+wave,3,13,ORB,12.0185,6.206
+wave,3,13,XFeat baseline,,49.417
+wave,3,13,XFeat tuned,1.0933,59.841
+wave,3,14,ORB,5.9036,6.043
+wave,3,14,XFeat baseline,,53.182
+wave,3,14,XFeat tuned,1.6797,60.852
+wave,3,15,ORB,7.1008,6.099
+wave,3,15,XFeat baseline,,49.723
+wave,3,15,XFeat tuned,1.5239,59.065
+wave,4,0,ORB,23.5194,5.468
+wave,4,0,XFeat baseline,416.3102,55.823
+wave,4,0,XFeat tuned,2.9828,57.765
+wave,4,1,ORB,4.9885,6.335
+wave,4,1,XFeat baseline,,47.825
+wave,4,1,XFeat tuned,3.0716,56.808
+wave,4,2,ORB,13.2868,5.739
+wave,4,2,XFeat baseline,,47.727
+wave,4,2,XFeat tuned,2.1190,58.184
+wave,4,3,ORB,13.1642,5.232
+wave,4,3,XFeat baseline,,48.796
+wave,4,3,XFeat tuned,2.5017,81.543
+wave,4,4,ORB,15.7246,6.215
+wave,4,4,XFeat baseline,629.0914,54.420
+wave,4,4,XFeat tuned,2.7682,67.847
+wave,4,5,ORB,4.5107,4.924
+wave,4,5,XFeat baseline,,51.162
+wave,4,5,XFeat tuned,2.3173,66.799
+wave,4,6,ORB,15.1503,5.125
+wave,4,6,XFeat baseline,,51.650
+wave,4,6,XFeat tuned,3.5804,140.404
+wave,4,7,ORB,24.3163,7.099
+wave,4,7,XFeat baseline,,62.838
+wave,4,7,XFeat tuned,2.7156,60.262
+wave,4,8,ORB,17.2684,5.522
+wave,4,8,XFeat baseline,,54.665
+wave,4,8,XFeat tuned,2.0912,65.727
+wave,4,9,ORB,2.1911,4.736
+wave,4,9,XFeat baseline,,50.321
+wave,4,9,XFeat tuned,2.7024,61.875
+wave,4,10,ORB,11.4991,6.032
+wave,4,10,XFeat baseline,,53.944
+wave,4,10,XFeat tuned,2.5760,61.303
+wave,4,11,ORB,6.8518,5.806
+wave,4,11,XFeat baseline,,48.715
+wave,4,11,XFeat tuned,1.9551,61.821
+wave,4,12,ORB,23.6856,5.920
+wave,4,12,XFeat baseline,,57.757
+wave,4,12,XFeat tuned,3.8224,67.537
+wave,4,13,ORB,11.2671,5.288
+wave,4,13,XFeat baseline,,63.866
+wave,4,13,XFeat tuned,2.9399,61.932
+wave,4,14,ORB,4.3353,5.205
+wave,4,14,XFeat baseline,,60.119
+wave,4,14,XFeat tuned,1.9841,72.414
+wave,4,15,ORB,10.2263,5.975
+wave,4,15,XFeat baseline,,63.074
+wave,4,15,XFeat tuned,5.8217,66.925
+wave,5,0,ORB,12.6256,6.181
+wave,5,0,XFeat baseline,,60.961
+wave,5,0,XFeat tuned,5.6650,65.439
+wave,5,1,ORB,6.4678,5.072
+wave,5,1,XFeat baseline,,49.522
+wave,5,1,XFeat tuned,7.0915,63.521
+wave,5,2,ORB,23.6064,6.321
+wave,5,2,XFeat baseline,,57.573
+wave,5,2,XFeat tuned,8.8273,61.385
+wave,5,3,ORB,27.7802,5.899
+wave,5,3,XFeat baseline,,54.846
+wave,5,3,XFeat tuned,,69.284
+wave,5,4,ORB,46.2881,7.356
+wave,5,4,XFeat baseline,,57.078
+wave,5,4,XFeat tuned,8.4816,61.313
+wave,5,5,ORB,10.3657,7.163
+wave,5,5,XFeat baseline,92.8367,55.759
+wave,5,5,XFeat tuned,15.1866,57.731
+wave,5,6,ORB,6.3440,4.265
+wave,5,6,XFeat baseline,69.2990,61.447
+wave,5,6,XFeat tuned,15.8240,64.149
+wave,5,7,ORB,20.7844,4.186
+wave,5,7,XFeat baseline,,48.058
+wave,5,7,XFeat tuned,,61.004
+wave,5,8,ORB,36.6947,6.469
+wave,5,8,XFeat baseline,,58.248
+wave,5,8,XFeat tuned,19.8895,65.192
+wave,5,9,ORB,25.5629,4.786
+wave,5,9,XFeat baseline,,58.989
+wave,5,9,XFeat tuned,14.9460,65.808
+wave,5,10,ORB,18.6832,6.340
+wave,5,10,XFeat baseline,,52.360
+wave,5,10,XFeat tuned,2.9068,61.780
+wave,5,11,ORB,43.7558,4.691
+wave,5,11,XFeat baseline,,54.676
+wave,5,11,XFeat tuned,7.1462,63.122
+wave,5,12,ORB,18.9256,4.948
+wave,5,12,XFeat baseline,,52.281
+wave,5,12,XFeat tuned,4.6091,65.670
+wave,5,13,ORB,37.4114,6.764
+wave,5,13,XFeat baseline,,56.789
+wave,5,13,XFeat tuned,5.6291,58.621
+wave,5,14,ORB,23.2664,5.420
+wave,5,14,XFeat baseline,,50.115
+wave,5,14,XFeat tuned,71.4527,60.590
+wave,5,15,ORB,32.7027,6.062
+wave,5,15,XFeat baseline,,56.856
+wave,5,15,XFeat tuned,18.0618,69.342
+wave,6,0,ORB,27.9056,7.854
+wave,6,0,XFeat baseline,,54.079
+wave,6,0,XFeat tuned,,62.437
+wave,6,1,ORB,18.1287,7.424
+wave,6,1,XFeat baseline,,52.603
+wave,6,1,XFeat tuned,,64.228
+wave,6,2,ORB,24.5186,8.508
+wave,6,2,XFeat baseline,,66.237
+wave,6,2,XFeat tuned,,74.946
+wave,6,3,ORB,108.1697,7.330
+wave,6,3,XFeat baseline,,51.254
+wave,6,3,XFeat tuned,,53.764
+wave,6,4,ORB,18.6422,6.145
+wave,6,4,XFeat baseline,,47.037
+wave,6,4,XFeat tuned,78.9053,53.617
+wave,6,5,ORB,10.1165,3.961
+wave,6,5,XFeat baseline,,46.199
+wave,6,5,XFeat tuned,,53.100
+wave,6,6,ORB,50.5581,5.743
+wave,6,6,XFeat baseline,,45.285
+wave,6,6,XFeat tuned,,51.832
+wave,6,7,ORB,29.5046,4.648
+wave,6,7,XFeat baseline,,44.490
+wave,6,7,XFeat tuned,,51.700
+wave,6,8,ORB,53.2261,5.249
+wave,6,8,XFeat baseline,,45.918
+wave,6,8,XFeat tuned,,52.077
+wave,6,9,ORB,41.2377,7.369
+wave,6,9,XFeat baseline,,45.226
+wave,6,9,XFeat tuned,,53.383
+wave,6,10,ORB,22.6284,5.087
+wave,6,10,XFeat baseline,,47.782
+wave,6,10,XFeat tuned,,54.660
+wave,6,11,ORB,27.4133,5.704
+wave,6,11,XFeat baseline,,44.820
+wave,6,11,XFeat tuned,,53.502
+wave,6,12,ORB,40.9314,5.864
+wave,6,12,XFeat baseline,,46.692
+wave,6,12,XFeat tuned,,53.394
+wave,6,13,ORB,42.0897,3.972
+wave,6,13,XFeat baseline,,47.009
+wave,6,13,XFeat tuned,,52.943
+wave,6,14,ORB,18.8593,6.072
+wave,6,14,XFeat baseline,,49.540
+wave,6,14,XFeat tuned,,51.835
+wave,6,15,ORB,19.0107,12.155
+wave,6,15,XFeat baseline,,45.760
+wave,6,15,XFeat tuned,,50.947
+wave,7,0,ORB,44.7054,11.780
+wave,7,0,XFeat baseline,,45.817
+wave,7,0,XFeat tuned,,53.987
+wave,7,1,ORB,111.8873,33.918
+wave,7,1,XFeat baseline,,47.891
+wave,7,1,XFeat tuned,,50.876
+wave,7,2,ORB,93.9845,15.591
+wave,7,2,XFeat baseline,,46.003
+wave,7,2,XFeat tuned,,51.456
+wave,7,3,ORB,37.4318,21.061
+wave,7,3,XFeat baseline,,47.587
+wave,7,3,XFeat tuned,,50.611
+wave,7,4,ORB,106.2181,4.962
+wave,7,4,XFeat baseline,,49.306
+wave,7,4,XFeat tuned,,51.689
+wave,7,5,ORB,72.8636,22.298
+wave,7,5,XFeat baseline,,47.896
+wave,7,5,XFeat tuned,,53.684
+wave,7,6,ORB,241.0493,8.264
+wave,7,6,XFeat baseline,,47.059
+wave,7,6,XFeat tuned,,50.814
+wave,7,7,ORB,157.3953,22.712
+wave,7,7,XFeat baseline,,45.935
+wave,7,7,XFeat tuned,,51.132
+wave,7,8,ORB,150.3646,25.463
+wave,7,8,XFeat baseline,,47.423
+wave,7,8,XFeat tuned,,52.433
+wave,7,9,ORB,414.0770,16.472
+wave,7,9,XFeat baseline,,46.529
+wave,7,9,XFeat tuned,,54.720
+wave,7,10,ORB,19.1259,7.566
+wave,7,10,XFeat baseline,,48.647
+wave,7,10,XFeat tuned,,49.492
+wave,7,11,ORB,,10.597
+wave,7,11,XFeat baseline,,46.397
+wave,7,11,XFeat tuned,,55.541
+wave,7,12,ORB,299.2164,21.780
+wave,7,12,XFeat baseline,,45.537
+wave,7,12,XFeat tuned,,50.578
+wave,7,13,ORB,238.3372,14.761
+wave,7,13,XFeat baseline,,48.018
+wave,7,13,XFeat tuned,,52.210
+wave,7,14,ORB,33.1241,13.571
+wave,7,14,XFeat baseline,,48.255
+wave,7,14,XFeat tuned,,51.636
+wave,7,15,ORB,301.4387,14.269
+wave,7,15,XFeat baseline,,43.927
+wave,7,15,XFeat tuned,,55.544
+wave,8,0,ORB,254.2546,6.474
+wave,8,0,XFeat baseline,,46.805
+wave,8,0,XFeat tuned,,52.653
+wave,8,1,ORB,1026.2726,9.870
+wave,8,1,XFeat baseline,,48.639
+wave,8,1,XFeat tuned,,50.141
+wave,8,2,ORB,260.7930,5.542
+wave,8,2,XFeat baseline,,44.740
+wave,8,2,XFeat tuned,,48.912
+wave,8,3,ORB,,5.230
+wave,8,3,XFeat baseline,,47.678
+wave,8,3,XFeat tuned,,48.096
+wave,8,4,ORB,245.8503,17.092
+wave,8,4,XFeat baseline,,43.825
+wave,8,4,XFeat tuned,,48.178
+wave,8,5,ORB,249.1714,7.381
+wave,8,5,XFeat baseline,,44.748
+wave,8,5,XFeat tuned,,49.224
+wave,8,6,ORB,232.2430,4.860
+wave,8,6,XFeat baseline,,45.360
+wave,8,6,XFeat tuned,,52.980
+wave,8,7,ORB,,7.359
+wave,8,7,XFeat baseline,,47.011
+wave,8,7,XFeat tuned,,48.644
+wave,8,8,ORB,,7.098
+wave,8,8,XFeat baseline,,43.819
+wave,8,8,XFeat tuned,,48.709
+wave,8,9,ORB,,6.469
+wave,8,9,XFeat baseline,,45.015
+wave,8,9,XFeat tuned,,49.786
+wave,8,10,ORB,263.9975,8.387
+wave,8,10,XFeat baseline,,45.143
+wave,8,10,XFeat tuned,,48.467
+wave,8,11,ORB,253.2477,4.857
+wave,8,11,XFeat baseline,,50.166
+wave,8,11,XFeat tuned,,50.492
+wave,8,12,ORB,241.4493,11.526
+wave,8,12,XFeat baseline,,45.990
+wave,8,12,XFeat tuned,,49.988
+wave,8,13,ORB,244.6127,17.181
+wave,8,13,XFeat baseline,,44.378
+wave,8,13,XFeat tuned,,51.728
+wave,8,14,ORB,237.3949,7.458
+wave,8,14,XFeat baseline,,47.734
+wave,8,14,XFeat tuned,,51.905
+wave,8,15,ORB,249.3315,14.525
+wave,8,15,XFeat baseline,,50.471
+wave,8,15,XFeat tuned,,49.521
+wave,9,0,ORB,,2.911
+wave,9,0,XFeat baseline,,44.715
+wave,9,0,XFeat tuned,,47.307
+wave,9,1,ORB,,2.797
+wave,9,1,XFeat baseline,,43.502
+wave,9,1,XFeat tuned,,51.189
+wave,9,2,ORB,257.7603,10.090
+wave,9,2,XFeat baseline,,45.373
+wave,9,2,XFeat tuned,,49.323
+wave,9,3,ORB,,2.907
+wave,9,3,XFeat baseline,,46.840
+wave,9,3,XFeat tuned,,48.531
+wave,9,4,ORB,,7.857
+wave,9,4,XFeat baseline,,47.228
+wave,9,4,XFeat tuned,,49.994
+wave,9,5,ORB,,2.789
+wave,9,5,XFeat baseline,,47.453
+wave,9,5,XFeat tuned,,52.092
+wave,9,6,ORB,237.3432,4.199
+wave,9,6,XFeat baseline,,45.144
+wave,9,6,XFeat tuned,,47.768
+wave,9,7,ORB,,2.856
+wave,9,7,XFeat baseline,,47.172
+wave,9,7,XFeat tuned,,48.939
+wave,9,8,ORB,254.7286,6.622
+wave,9,8,XFeat baseline,,45.848
+wave,9,8,XFeat tuned,,49.611
+wave,9,9,ORB,,2.916
+wave,9,9,XFeat baseline,,47.166
+wave,9,9,XFeat tuned,,47.027
+wave,9,10,ORB,,3.531
+wave,9,10,XFeat baseline,,47.210
+wave,9,10,XFeat tuned,,49.697
+wave,9,11,ORB,253.8089,7.479
+wave,9,11,XFeat baseline,,44.416
+wave,9,11,XFeat tuned,,49.107
+wave,9,12,ORB,,10.089
+wave,9,12,XFeat baseline,,43.890
+wave,9,12,XFeat tuned,,48.113
+wave,9,13,ORB,,2.861
+wave,9,13,XFeat baseline,,44.149
+wave,9,13,XFeat tuned,,50.080
+wave,9,14,ORB,,2.973
+wave,9,14,XFeat baseline,,44.896
+wave,9,14,XFeat tuned,,49.194
+wave,9,15,ORB,244.1070,4.929
+wave,9,15,XFeat baseline,,43.896
+wave,9,15,XFeat tuned,,48.762
+wave,10,0,ORB,,2.905
+wave,10,0,XFeat baseline,,44.616
+wave,10,0,XFeat tuned,,47.817
+wave,10,1,ORB,,1.791
+wave,10,1,XFeat baseline,,45.200
+wave,10,1,XFeat tuned,,48.222
+wave,10,2,ORB,,3.120
+wave,10,2,XFeat baseline,,48.423
+wave,10,2,XFeat tuned,,49.303
+wave,10,3,ORB,,2.973
+wave,10,3,XFeat baseline,,43.665
+wave,10,3,XFeat tuned,,46.056
+wave,10,4,ORB,,2.114
+wave,10,4,XFeat baseline,,46.939
+wave,10,4,XFeat tuned,,46.532
+wave,10,5,ORB,,2.008
+wave,10,5,XFeat baseline,,44.341
+wave,10,5,XFeat tuned,,48.707
+wave,10,6,ORB,,2.046
+wave,10,6,XFeat baseline,,45.109
+wave,10,6,XFeat tuned,,50.381
+wave,10,7,ORB,,2.068
+wave,10,7,XFeat baseline,,45.988
+wave,10,7,XFeat tuned,,48.141
+wave,10,8,ORB,,2.996
+wave,10,8,XFeat baseline,,45.338
+wave,10,8,XFeat tuned,,46.881
+wave,10,9,ORB,,3.266
+wave,10,9,XFeat baseline,,45.011
+wave,10,9,XFeat tuned,,49.478
+wave,10,10,ORB,,2.090
+wave,10,10,XFeat baseline,,45.249
+wave,10,10,XFeat tuned,,45.842
+wave,10,11,ORB,,2.936
+wave,10,11,XFeat baseline,,49.201
+wave,10,11,XFeat tuned,,50.452
+wave,10,12,ORB,,2.079
+wave,10,12,XFeat baseline,,45.960
+wave,10,12,XFeat tuned,,50.233
+wave,10,13,ORB,,2.892
+wave,10,13,XFeat baseline,,46.340
+wave,10,13,XFeat tuned,,47.587
+wave,10,14,ORB,,3.184
+wave,10,14,XFeat baseline,,44.719
+wave,10,14,XFeat tuned,,49.567
+wave,10,15,ORB,,2.099
+wave,10,15,XFeat baseline,,45.138
+wave,10,15,XFeat tuned,,49.605
+wave,11,0,ORB,,1.905
+wave,11,0,XFeat baseline,,44.572
+wave,11,0,XFeat tuned,,47.848
+wave,11,1,ORB,,1.264
+wave,11,1,XFeat baseline,,45.612
+wave,11,1,XFeat tuned,,52.498
+wave,11,2,ORB,,1.215
+wave,11,2,XFeat baseline,,46.046
+wave,11,2,XFeat tuned,,47.716
+wave,11,3,ORB,,1.283
+wave,11,3,XFeat baseline,,46.059
+wave,11,3,XFeat tuned,,46.803
+wave,11,4,ORB,,3.048
+wave,11,4,XFeat baseline,,46.465
+wave,11,4,XFeat tuned,,46.378
+wave,11,5,ORB,,1.823
+wave,11,5,XFeat baseline,,46.154
+wave,11,5,XFeat tuned,,51.668
+wave,11,6,ORB,,1.275
+wave,11,6,XFeat baseline,,45.425
+wave,11,6,XFeat tuned,,47.963
+wave,11,7,ORB,,1.268
+wave,11,7,XFeat baseline,,50.056
+wave,11,7,XFeat tuned,,48.320
+wave,11,8,ORB,,1.289
+wave,11,8,XFeat baseline,,45.662
+wave,11,8,XFeat tuned,,47.449
+wave,11,9,ORB,,1.271
+wave,11,9,XFeat baseline,,46.956
+wave,11,9,XFeat tuned,,46.975
+wave,11,10,ORB,,1.968
+wave,11,10,XFeat baseline,,45.067
+wave,11,10,XFeat tuned,,48.621
+wave,11,11,ORB,,1.260
+wave,11,11,XFeat baseline,,44.808
+wave,11,11,XFeat tuned,,46.147
+wave,11,12,ORB,,1.280
+wave,11,12,XFeat baseline,,47.538
+wave,11,12,XFeat tuned,,48.637
+wave,11,13,ORB,,1.277
+wave,11,13,XFeat baseline,,45.151
+wave,11,13,XFeat tuned,,47.263
+wave,11,14,ORB,,1.296
+wave,11,14,XFeat baseline,,47.364
+wave,11,14,XFeat tuned,,49.633
+wave,11,15,ORB,,1.793
+wave,11,15,XFeat baseline,,46.576
+wave,11,15,XFeat tuned,,46.501
+wave,12,0,ORB,,1.250
+wave,12,0,XFeat baseline,,43.206
+wave,12,0,XFeat tuned,,47.451
+wave,12,1,ORB,,1.299
+wave,12,1,XFeat baseline,,44.817
+wave,12,1,XFeat tuned,,47.173
+wave,12,2,ORB,,1.264
+wave,12,2,XFeat baseline,,45.158
+wave,12,2,XFeat tuned,,45.803
+wave,12,3,ORB,,1.268
+wave,12,3,XFeat baseline,,44.918
+wave,12,3,XFeat tuned,,50.233
+wave,12,4,ORB,,1.262
+wave,12,4,XFeat baseline,,45.006
+wave,12,4,XFeat tuned,,49.102
+wave,12,5,ORB,,1.281
+wave,12,5,XFeat baseline,,45.743
+wave,12,5,XFeat tuned,,49.369
+wave,12,6,ORB,,1.252
+wave,12,6,XFeat baseline,,45.022
+wave,12,6,XFeat tuned,,50.234
+wave,12,7,ORB,,1.286
+wave,12,7,XFeat baseline,,46.345
+wave,12,7,XFeat tuned,,45.394
+wave,12,8,ORB,,1.268
+wave,12,8,XFeat baseline,,43.047
+wave,12,8,XFeat tuned,,46.141
+wave,12,9,ORB,,1.258
+wave,12,9,XFeat baseline,,44.882
+wave,12,9,XFeat tuned,,49.415
+wave,12,10,ORB,,1.216
+wave,12,10,XFeat baseline,,45.910
+wave,12,10,XFeat tuned,,48.676
+wave,12,11,ORB,,1.253
+wave,12,11,XFeat baseline,,47.619
+wave,12,11,XFeat tuned,,45.980
+wave,12,12,ORB,,1.230
+wave,12,12,XFeat baseline,,44.860
+wave,12,12,XFeat tuned,,48.255
+wave,12,13,ORB,,1.271
+wave,12,13,XFeat baseline,,47.105
+wave,12,13,XFeat tuned,,47.139
+wave,12,14,ORB,,1.273
+wave,12,14,XFeat baseline,,45.807
+wave,12,14,XFeat tuned,,49.175
+wave,12,15,ORB,,1.411
+wave,12,15,XFeat baseline,,44.246
+wave,12,15,XFeat tuned,,47.362
+train,0,0,ORB,1.4478,8.152
+train,0,0,XFeat baseline,1.0454,53.771
+train,0,0,XFeat tuned,1.4358,61.131
+train,0,1,ORB,4.0455,10.624
+train,0,1,XFeat baseline,2.6772,55.148
+train,0,1,XFeat tuned,1.4525,62.040
+train,0,2,ORB,1.4722,7.834
+train,0,2,XFeat baseline,0.7716,53.991
+train,0,2,XFeat tuned,1.1934,61.578
+train,0,3,ORB,1.6751,7.931
+train,0,3,XFeat baseline,1.8631,51.963
+train,0,3,XFeat tuned,1.4057,62.913
+train,0,4,ORB,1.4321,7.861
+train,0,4,XFeat baseline,3.8424,52.573
+train,0,4,XFeat tuned,1.2168,59.902
+train,0,5,ORB,1.0660,8.022
+train,0,5,XFeat baseline,2.4001,53.981
+train,0,5,XFeat tuned,1.0446,61.187
+train,0,6,ORB,0.9918,8.619
+train,0,6,XFeat baseline,2.9590,54.405
+train,0,6,XFeat tuned,1.3866,63.197
+train,0,7,ORB,2.9496,7.877
+train,0,7,XFeat baseline,1.8907,52.352
+train,0,7,XFeat tuned,1.6432,59.114
+train,0,8,ORB,1.0390,8.674
+train,0,8,XFeat baseline,2.1624,54.680
+train,0,8,XFeat tuned,1.1283,60.664
+train,0,9,ORB,3.8721,8.128
+train,0,9,XFeat baseline,1.8756,52.849
+train,0,9,XFeat tuned,1.0070,60.880
+train,0,10,ORB,4.9524,8.927
+train,0,10,XFeat baseline,1.2766,54.558
+train,0,10,XFeat tuned,0.7835,63.518
+train,0,11,ORB,0.7051,8.159
+train,0,11,XFeat baseline,1.1709,53.782
+train,0,11,XFeat tuned,0.5857,60.489
+train,0,12,ORB,0.9889,7.786
+train,0,12,XFeat baseline,1.4834,53.897
+train,0,12,XFeat tuned,1.2909,61.447
+train,0,13,ORB,1.5967,7.844
+train,0,13,XFeat baseline,2.0918,53.063
+train,0,13,XFeat tuned,2.1330,60.017
+train,0,14,ORB,1.3936,8.529
+train,0,14,XFeat baseline,1.0008,52.550
+train,0,14,XFeat tuned,0.8003,60.332
+train,0,15,ORB,5.6487,8.441
+train,0,15,XFeat baseline,0.4945,53.090
+train,0,15,XFeat tuned,0.7623,61.249
+train,1,0,ORB,1.2803,7.240
+train,1,0,XFeat baseline,8.1086,55.876
+train,1,0,XFeat tuned,0.9437,59.237
+train,1,1,ORB,3.6327,7.143
+train,1,1,XFeat baseline,3.3673,50.203
+train,1,1,XFeat tuned,1.2721,63.234
+train,1,2,ORB,0.9655,8.630
+train,1,2,XFeat baseline,3.5438,49.462
+train,1,2,XFeat tuned,0.9052,60.738
+train,1,3,ORB,4.3036,7.723
+train,1,3,XFeat baseline,2.2993,50.969
+train,1,3,XFeat tuned,1.5819,63.930
+train,1,4,ORB,3.4279,7.510
+train,1,4,XFeat baseline,10.1469,50.316
+train,1,4,XFeat tuned,0.7598,65.525
+train,1,5,ORB,1.9686,7.882
+train,1,5,XFeat baseline,1.9538,51.137
+train,1,5,XFeat tuned,0.5812,61.920
+train,1,6,ORB,0.9662,7.220
+train,1,6,XFeat baseline,6.7230,53.982
+train,1,6,XFeat tuned,1.4950,61.033
+train,1,7,ORB,0.6934,8.089
+train,1,7,XFeat baseline,2.9254,50.175
+train,1,7,XFeat tuned,1.0187,65.518
+train,1,8,ORB,2.4919,7.675
+train,1,8,XFeat baseline,11.6500,53.536
+train,1,8,XFeat tuned,0.7030,59.998
+train,1,9,ORB,2.2748,7.162
+train,1,9,XFeat baseline,4.4516,53.123
+train,1,9,XFeat tuned,0.8478,60.269
+train,1,10,ORB,2.2183,7.213
+train,1,10,XFeat baseline,4.7753,52.722
+train,1,10,XFeat tuned,0.8715,60.126
+train,1,11,ORB,1.8730,7.496
+train,1,11,XFeat baseline,3.2318,48.905
+train,1,11,XFeat tuned,0.8861,61.436
+train,1,12,ORB,1.2985,7.431
+train,1,12,XFeat baseline,4.2880,50.971
+train,1,12,XFeat tuned,0.9145,61.989
+train,1,13,ORB,0.7102,7.506
+train,1,13,XFeat baseline,1.3759,53.044
+train,1,13,XFeat tuned,1.2072,59.108
+train,1,14,ORB,1.0915,8.919
+train,1,14,XFeat baseline,1.5506,49.847
+train,1,14,XFeat tuned,1.0150,61.031
+train,1,15,ORB,0.7737,7.468
+train,1,15,XFeat baseline,7.4708,51.117
+train,1,15,XFeat tuned,0.9578,59.803
+train,2,0,ORB,11.7948,5.647
+train,2,0,XFeat baseline,3.4781,48.130
+train,2,0,XFeat tuned,2.0950,61.828
+train,2,1,ORB,1.7085,4.501
+train,2,1,XFeat baseline,5.3879,49.850
+train,2,1,XFeat tuned,2.4156,60.408
+train,2,2,ORB,3.0372,4.815
+train,2,2,XFeat baseline,5.7042,52.419
+train,2,2,XFeat tuned,1.8697,61.524
+train,2,3,ORB,3.4292,5.064
+train,2,3,XFeat baseline,6.8651,51.657
+train,2,3,XFeat tuned,1.7946,60.813
+train,2,4,ORB,7.5545,4.957
+train,2,4,XFeat baseline,18.4298,49.690
+train,2,4,XFeat tuned,1.8005,60.163
+train,2,5,ORB,1.1865,4.377
+train,2,5,XFeat baseline,7.5289,48.074
+train,2,5,XFeat tuned,1.8264,62.372
+train,2,6,ORB,2.8224,4.647
+train,2,6,XFeat baseline,18.9149,47.679
+train,2,6,XFeat tuned,1.1599,60.616
+train,2,7,ORB,2.9705,4.509
+train,2,7,XFeat baseline,12.1306,49.106
+train,2,7,XFeat tuned,1.0455,60.845
+train,2,8,ORB,4.2437,4.905
+train,2,8,XFeat baseline,7.4642,48.755
+train,2,8,XFeat tuned,2.2862,62.833
+train,2,9,ORB,6.0106,4.878
+train,2,9,XFeat baseline,13.0991,49.814
+train,2,9,XFeat tuned,1.2717,59.741
+train,2,10,ORB,2.2819,4.889
+train,2,10,XFeat baseline,17.6782,48.228
+train,2,10,XFeat tuned,1.5632,60.662
+train,2,11,ORB,11.1987,5.341
+train,2,11,XFeat baseline,30.0562,50.619
+train,2,11,XFeat tuned,2.2791,59.950
+train,2,12,ORB,10.9852,5.021
+train,2,12,XFeat baseline,2.5599,48.783
+train,2,12,XFeat tuned,1.6517,61.924
+train,2,13,ORB,3.6105,4.837
+train,2,13,XFeat baseline,7.5680,48.044
+train,2,13,XFeat tuned,1.8525,63.898
+train,2,14,ORB,10.7344,4.793
+train,2,14,XFeat baseline,5.0877,48.507
+train,2,14,XFeat tuned,1.2138,64.972
+train,2,15,ORB,4.1929,4.852
+train,2,15,XFeat baseline,5.8193,45.887
+train,2,15,XFeat tuned,2.7018,60.739
+train,3,0,ORB,2.8341,3.635
+train,3,0,XFeat baseline,349.5979,50.575
+train,3,0,XFeat tuned,2.1018,58.262
+train,3,1,ORB,26.9209,4.169
+train,3,1,XFeat baseline,10.6408,53.721
+train,3,1,XFeat tuned,3.3329,60.428
+train,3,2,ORB,31.1655,4.296
+train,3,2,XFeat baseline,31.4865,47.747
+train,3,2,XFeat tuned,2.8117,61.140
+train,3,3,ORB,34.0793,5.003
+train,3,3,XFeat baseline,,46.943
+train,3,3,XFeat tuned,2.1538,59.222
+train,3,4,ORB,5.1807,3.738
+train,3,4,XFeat baseline,,51.427
+train,3,4,XFeat tuned,4.8095,59.896
+train,3,5,ORB,16.5670,3.378
+train,3,5,XFeat baseline,57.8842,47.663
+train,3,5,XFeat tuned,1.4252,55.880
+train,3,6,ORB,14.4778,3.951
+train,3,6,XFeat baseline,,47.886
+train,3,6,XFeat tuned,2.2872,57.041
+train,3,7,ORB,23.2315,4.419
+train,3,7,XFeat baseline,25.0514,47.566
+train,3,7,XFeat tuned,1.2467,57.555
+train,3,8,ORB,28.7109,3.563
+train,3,8,XFeat baseline,97.7615,46.633
+train,3,8,XFeat tuned,3.1652,56.248
+train,3,9,ORB,4.3725,4.433
+train,3,9,XFeat baseline,60.4992,46.188
+train,3,9,XFeat tuned,1.8471,57.244
+train,3,10,ORB,11.3763,3.529
+train,3,10,XFeat baseline,81.6635,46.867
+train,3,10,XFeat tuned,2.7631,57.603
+train,3,11,ORB,14.9953,3.798
+train,3,11,XFeat baseline,1383.9343,47.111
+train,3,11,XFeat tuned,2.0914,57.091
+train,3,12,ORB,11.7753,3.632
+train,3,12,XFeat baseline,,49.161
+train,3,12,XFeat tuned,2.3910,56.922
+train,3,13,ORB,22.5599,3.943
+train,3,13,XFeat baseline,35.3524,47.025
+train,3,13,XFeat tuned,1.3434,56.609
+train,3,14,ORB,10.7964,3.981
+train,3,14,XFeat baseline,,44.963
+train,3,14,XFeat tuned,2.3909,58.343
+train,3,15,ORB,7.1510,3.783
+train,3,15,XFeat baseline,,48.782
+train,3,15,XFeat tuned,5.0360,56.950
+train,4,0,ORB,21.4537,3.672
+train,4,0,XFeat baseline,,45.118
+train,4,0,XFeat tuned,5.7335,54.494
+train,4,1,ORB,5.2460,3.959
+train,4,1,XFeat baseline,,52.236
+train,4,1,XFeat tuned,4.5011,53.688
+train,4,2,ORB,18.8624,3.763
+train,4,2,XFeat baseline,,45.342
+train,4,2,XFeat tuned,5.3641,57.532
+train,4,3,ORB,36.0813,4.966
+train,4,3,XFeat baseline,,44.734
+train,4,3,XFeat tuned,4.9506,55.069
+train,4,4,ORB,12.9142,3.633
+train,4,4,XFeat baseline,,44.496
+train,4,4,XFeat tuned,3.8150,52.525
+train,4,5,ORB,47.7193,3.761
+train,4,5,XFeat baseline,,45.162
+train,4,5,XFeat tuned,4.7658,54.698
+train,4,6,ORB,35.9863,3.551
+train,4,6,XFeat baseline,,43.770
+train,4,6,XFeat tuned,4.3706,53.145
+train,4,7,ORB,7.0770,3.267
+train,4,7,XFeat baseline,,47.972
+train,4,7,XFeat tuned,8.9064,55.061
+train,4,8,ORB,23.5377,4.626
+train,4,8,XFeat baseline,,46.817
+train,4,8,XFeat tuned,10.0900,55.710
+train,4,9,ORB,40.2415,4.600
+train,4,9,XFeat baseline,,45.791
+train,4,9,XFeat tuned,5.3242,53.800
+train,4,10,ORB,17.0215,3.721
+train,4,10,XFeat baseline,,45.844
+train,4,10,XFeat tuned,6.3879,56.508
+train,4,11,ORB,56.2138,4.019
+train,4,11,XFeat baseline,,45.660
+train,4,11,XFeat tuned,4.5125,53.434
+train,4,12,ORB,24.4014,3.160
+train,4,12,XFeat baseline,,46.082
+train,4,12,XFeat tuned,9.4836,55.632
+train,4,13,ORB,132.6530,5.580
+train,4,13,XFeat baseline,,48.666
+train,4,13,XFeat tuned,8.6382,54.218
+train,4,14,ORB,764.8901,3.952
+train,4,14,XFeat baseline,,46.265
+train,4,14,XFeat tuned,7.7975,55.650
+train,4,15,ORB,11.9304,6.261
+train,4,15,XFeat baseline,,47.361
+train,4,15,XFeat tuned,3.3483,56.432
+train,5,0,ORB,430.9013,4.353
+train,5,0,XFeat baseline,,46.893
+train,5,0,XFeat tuned,10.4711,52.050
+train,5,1,ORB,51.3395,5.902
+train,5,1,XFeat baseline,,45.967
+train,5,1,XFeat tuned,6.0115,51.122
+train,5,2,ORB,275.4276,5.929
+train,5,2,XFeat baseline,,43.893
+train,5,2,XFeat tuned,6.4683,51.524
+train,5,3,ORB,51.7268,5.488
+train,5,3,XFeat baseline,,45.518
+train,5,3,XFeat tuned,12.2330,53.243
+train,5,4,ORB,13.1919,4.921
+train,5,4,XFeat baseline,,46.257
+train,5,4,XFeat tuned,2.2442,50.125
+train,5,5,ORB,81.5956,3.539
+train,5,5,XFeat baseline,,47.622
+train,5,5,XFeat tuned,17.0356,49.858
+train,5,6,ORB,,5.045
+train,5,6,XFeat baseline,,46.827
+train,5,6,XFeat tuned,7.9914,50.767
+train,5,7,ORB,30.9271,3.861
+train,5,7,XFeat baseline,,46.268
+train,5,7,XFeat tuned,18.6125,52.798
+train,5,8,ORB,15.0070,6.029
+train,5,8,XFeat baseline,,46.769
+train,5,8,XFeat tuned,13.7188,52.546
+train,5,9,ORB,114.6094,5.146
+train,5,9,XFeat baseline,,45.764
+train,5,9,XFeat tuned,6.6955,49.844
+train,5,10,ORB,33.1922,4.530
+train,5,10,XFeat baseline,,44.890
+train,5,10,XFeat tuned,42.1457,50.699
+train,5,11,ORB,28.7067,4.877
+train,5,11,XFeat baseline,,45.244
+train,5,11,XFeat tuned,9.0126,51.553
+train,5,12,ORB,70.6093,3.984
+train,5,12,XFeat baseline,,44.486
+train,5,12,XFeat tuned,4.1264,49.914
+train,5,13,ORB,,2.288
+train,5,13,XFeat baseline,,44.527
+train,5,13,XFeat tuned,9.6551,50.860
+train,5,14,ORB,175.3610,3.810
+train,5,14,XFeat baseline,,46.020
+train,5,14,XFeat tuned,15.5652,52.506
+train,5,15,ORB,,5.033
+train,5,15,XFeat baseline,,45.132
+train,5,15,XFeat tuned,5.8482,53.818
+train,6,0,ORB,,2.379
+train,6,0,XFeat baseline,,44.557
+train,6,0,XFeat tuned,125.1637,51.190
+train,6,1,ORB,,2.157
+train,6,1,XFeat baseline,,44.866
+train,6,1,XFeat tuned,37.1187,49.438
+train,6,2,ORB,275.1924,3.167
+train,6,2,XFeat baseline,,46.476
+train,6,2,XFeat tuned,44.5879,49.800
+train,6,3,ORB,,2.119
+train,6,3,XFeat baseline,,48.034
+train,6,3,XFeat tuned,14.2542,51.665
+train,6,4,ORB,,4.320
+train,6,4,XFeat baseline,,46.294
+train,6,4,XFeat tuned,97.0005,50.285
+train,6,5,ORB,252.0944,3.865
+train,6,5,XFeat baseline,,44.783
+train,6,5,XFeat tuned,53.8505,50.240
+train,6,6,ORB,260.2051,11.427
+train,6,6,XFeat baseline,,43.954
+train,6,6,XFeat tuned,,50.807
+train,6,7,ORB,256.0091,4.740
+train,6,7,XFeat baseline,,44.385
+train,6,7,XFeat tuned,32.8066,50.185
+train,6,8,ORB,207.2985,4.770
+train,6,8,XFeat baseline,,49.643
+train,6,8,XFeat tuned,20.8900,50.854
+train,6,9,ORB,,4.742
+train,6,9,XFeat baseline,,45.879
+train,6,9,XFeat tuned,16.8692,52.654
+train,6,10,ORB,,2.137
+train,6,10,XFeat baseline,,44.453
+train,6,10,XFeat tuned,14.9743,52.415
+train,6,11,ORB,,7.493
+train,6,11,XFeat baseline,,47.156
+train,6,11,XFeat tuned,18.1248,53.967
+train,6,12,ORB,,2.736
+train,6,12,XFeat baseline,,49.114
+train,6,12,XFeat tuned,30.2615,51.089
+train,6,13,ORB,252.5387,4.453
+train,6,13,XFeat baseline,,50.609
+train,6,13,XFeat tuned,9.7269,66.628
+train,6,14,ORB,,2.289
+train,6,14,XFeat baseline,,54.434
+train,6,14,XFeat tuned,20.4393,69.044
+train,6,15,ORB,,4.706
+train,6,15,XFeat baseline,,58.159
+train,6,15,XFeat tuned,17.7235,59.158
+train,7,0,ORB,265.4943,5.836
+train,7,0,XFeat baseline,,48.753
+train,7,0,XFeat tuned,,58.310
+train,7,1,ORB,,2.752
+train,7,1,XFeat baseline,,51.135
+train,7,1,XFeat tuned,,51.478
+train,7,2,ORB,272.9211,2.873
+train,7,2,XFeat baseline,,52.308
+train,7,2,XFeat tuned,,54.018
+train,7,3,ORB,277.4877,11.789
+train,7,3,XFeat baseline,,50.740
+train,7,3,XFeat tuned,,63.271
+train,7,4,ORB,257.4178,5.419
+train,7,4,XFeat baseline,,51.837
+train,7,4,XFeat tuned,,59.840
+train,7,5,ORB,251.7669,27.994
+train,7,5,XFeat baseline,,86.764
+train,7,5,XFeat tuned,,91.917
+train,7,6,ORB,260.2391,14.708
+train,7,6,XFeat baseline,,71.758
+train,7,6,XFeat tuned,18.9882,52.236
+train,7,7,ORB,258.5574,162.227
+train,7,7,XFeat baseline,,48.555
+train,7,7,XFeat tuned,,126.507
+train,7,8,ORB,280.4700,12.074
+train,7,8,XFeat baseline,,81.682
+train,7,8,XFeat tuned,,84.043
+train,7,9,ORB,,36.962
+train,7,9,XFeat baseline,,309.580
+train,7,9,XFeat tuned,,303.929
+train,7,10,ORB,274.0434,8.240
+train,7,10,XFeat baseline,,158.716
+train,7,10,XFeat tuned,11.2591,173.066
+train,7,11,ORB,281.1300,31.925
+train,7,11,XFeat baseline,,81.695
+train,7,11,XFeat tuned,15.0057,63.443
+train,7,12,ORB,,3.471
+train,7,12,XFeat baseline,,54.625
+train,7,12,XFeat tuned,30.0449,144.558
+train,7,13,ORB,250.4130,11.731
+train,7,13,XFeat baseline,,98.763
+train,7,13,XFeat tuned,,80.705
+train,7,14,ORB,249.9971,5.074
+train,7,14,XFeat baseline,,71.828
+train,7,14,XFeat tuned,,85.721
+train,7,15,ORB,255.8140,4.710
+train,7,15,XFeat baseline,,64.032
+train,7,15,XFeat tuned,,69.046
+train,8,0,ORB,,4.942
+train,8,0,XFeat baseline,,60.452
+train,8,0,XFeat tuned,,65.536
+train,8,1,ORB,271.9584,3.910
+train,8,1,XFeat baseline,,55.623
+train,8,1,XFeat tuned,,59.961
+train,8,2,ORB,271.8384,15.479
+train,8,2,XFeat baseline,,51.347
+train,8,2,XFeat tuned,,56.366
+train,8,3,ORB,,3.098
+train,8,3,XFeat baseline,,54.087
+train,8,3,XFeat tuned,,74.630
+train,8,4,ORB,,3.137
+train,8,4,XFeat baseline,,48.900
+train,8,4,XFeat tuned,,49.566
+train,8,5,ORB,,2.897
+train,8,5,XFeat baseline,,49.768
+train,8,5,XFeat tuned,,55.590
+train,8,6,ORB,,3.013
+train,8,6,XFeat baseline,,48.965
+train,8,6,XFeat tuned,,53.928
+train,8,7,ORB,,3.029
+train,8,7,XFeat baseline,,55.171
+train,8,7,XFeat tuned,,53.841
+train,8,8,ORB,,3.133
+train,8,8,XFeat baseline,,51.716
+train,8,8,XFeat tuned,,53.080
+train,8,9,ORB,,3.702
+train,8,9,XFeat baseline,,50.565
+train,8,9,XFeat tuned,,55.624
+train,8,10,ORB,,3.473
+train,8,10,XFeat baseline,,55.036
+train,8,10,XFeat tuned,,56.473
+train,8,11,ORB,,3.020
+train,8,11,XFeat baseline,,51.804
+train,8,11,XFeat tuned,,55.799
+train,8,12,ORB,256.3988,18.697
+train,8,12,XFeat baseline,,58.099
+train,8,12,XFeat tuned,,54.213
+train,8,13,ORB,249.7837,15.301
+train,8,13,XFeat baseline,,52.923
+train,8,13,XFeat tuned,,57.830
+train,8,14,ORB,,3.174
+train,8,14,XFeat baseline,,53.483
+train,8,14,XFeat tuned,,56.120
+train,8,15,ORB,255.7956,15.101
+train,8,15,XFeat baseline,,52.393
+train,8,15,XFeat tuned,,56.918
+train,9,0,ORB,,3.126
+train,9,0,XFeat baseline,,47.409
+train,9,0,XFeat tuned,,51.406
+train,9,1,ORB,,1.847
+train,9,1,XFeat baseline,,50.458
+train,9,1,XFeat tuned,,56.065
+train,9,2,ORB,,1.889
+train,9,2,XFeat baseline,,50.284
+train,9,2,XFeat tuned,,51.255
+train,9,3,ORB,,1.908
+train,9,3,XFeat baseline,,50.511
+train,9,3,XFeat tuned,,61.375
+train,9,4,ORB,,2.065
+train,9,4,XFeat baseline,,59.069
+train,9,4,XFeat tuned,,52.940
+train,9,5,ORB,,1.423
+train,9,5,XFeat baseline,,50.860
+train,9,5,XFeat tuned,,56.240
+train,9,6,ORB,,2.118
+train,9,6,XFeat baseline,,47.353
+train,9,6,XFeat tuned,,48.440
+train,9,7,ORB,,1.832
+train,9,7,XFeat baseline,,50.834
+train,9,7,XFeat tuned,,49.514
+train,9,8,ORB,,1.949
+train,9,8,XFeat baseline,,47.215
+train,9,8,XFeat tuned,,51.688
+train,9,9,ORB,,1.833
+train,9,9,XFeat baseline,,58.239
+train,9,9,XFeat tuned,,55.843
+train,9,10,ORB,,1.876
+train,9,10,XFeat baseline,,47.550
+train,9,10,XFeat tuned,,49.161
+train,9,11,ORB,,1.856
+train,9,11,XFeat baseline,,47.084
+train,9,11,XFeat tuned,,53.279
+train,9,12,ORB,,1.790
+train,9,12,XFeat baseline,,48.487
+train,9,12,XFeat tuned,,50.195
+train,9,13,ORB,,1.855
+train,9,13,XFeat baseline,,50.155
+train,9,13,XFeat tuned,,52.297
+train,9,14,ORB,,2.161
+train,9,14,XFeat baseline,,52.560
+train,9,14,XFeat tuned,,62.816
+train,9,15,ORB,,3.303
+train,9,15,XFeat baseline,,55.805
+train,9,15,XFeat tuned,,57.717
+train,10,0,ORB,,1.438
+train,10,0,XFeat baseline,,49.219
+train,10,0,XFeat tuned,,55.435
+train,10,1,ORB,,1.379
+train,10,1,XFeat baseline,,50.525
+train,10,1,XFeat tuned,,56.202
+train,10,2,ORB,,1.346
+train,10,2,XFeat baseline,,51.756
+train,10,2,XFeat tuned,,58.209
+train,10,3,ORB,,1.864
+train,10,3,XFeat baseline,,54.175
+train,10,3,XFeat tuned,,53.077
+train,10,4,ORB,,1.301
+train,10,4,XFeat baseline,,46.180
+train,10,4,XFeat tuned,,46.909
+train,10,5,ORB,,1.284
+train,10,5,XFeat baseline,,49.409
+train,10,5,XFeat tuned,,49.583
+train,10,6,ORB,,1.260
+train,10,6,XFeat baseline,,45.100
+train,10,6,XFeat tuned,,47.688
+train,10,7,ORB,,1.263
+train,10,7,XFeat baseline,,49.900
+train,10,7,XFeat tuned,,47.463
+train,10,8,ORB,,1.294
+train,10,8,XFeat baseline,,46.672
+train,10,8,XFeat tuned,,47.302
+train,10,9,ORB,,1.305
+train,10,9,XFeat baseline,,44.967
+train,10,9,XFeat tuned,,50.903
+train,10,10,ORB,,1.252
+train,10,10,XFeat baseline,,46.533
+train,10,10,XFeat tuned,,51.668
+train,10,11,ORB,,1.277
+train,10,11,XFeat baseline,,44.343
+train,10,11,XFeat tuned,,52.348
+train,10,12,ORB,,1.257
+train,10,12,XFeat baseline,,47.007
+train,10,12,XFeat tuned,,50.178
+train,10,13,ORB,,1.288
+train,10,13,XFeat baseline,,49.072
+train,10,13,XFeat tuned,,50.490
+train,10,14,ORB,,1.330
+train,10,14,XFeat baseline,,51.167
+train,10,14,XFeat tuned,,52.340
+train,10,15,ORB,,1.307
+train,10,15,XFeat baseline,,49.191
+train,10,15,XFeat tuned,,48.148
+train,11,0,ORB,,1.345
+train,11,0,XFeat baseline,,48.038
+train,11,0,XFeat tuned,,48.480
+train,11,1,ORB,,1.261
+train,11,1,XFeat baseline,,45.944
+train,11,1,XFeat tuned,,47.481
+train,11,2,ORB,,1.262
+train,11,2,XFeat baseline,,46.171
+train,11,2,XFeat tuned,,50.355
+train,11,3,ORB,,1.341
+train,11,3,XFeat baseline,,51.838
+train,11,3,XFeat tuned,,49.345
+train,11,4,ORB,,1.549
+train,11,4,XFeat baseline,,45.046
+train,11,4,XFeat tuned,,47.108
+train,11,5,ORB,,1.457
+train,11,5,XFeat baseline,,44.556
+train,11,5,XFeat tuned,,46.772
+train,11,6,ORB,,1.279
+train,11,6,XFeat baseline,,45.436
+train,11,6,XFeat tuned,,47.673
+train,11,7,ORB,,1.267
+train,11,7,XFeat baseline,,44.239
+train,11,7,XFeat tuned,,48.218
+train,11,8,ORB,,1.330
+train,11,8,XFeat baseline,,44.993
+train,11,8,XFeat tuned,,45.447
+train,11,9,ORB,,1.290
+train,11,9,XFeat baseline,,46.796
+train,11,9,XFeat tuned,,48.365
+train,11,10,ORB,,1.253
+train,11,10,XFeat baseline,,45.912
+train,11,10,XFeat tuned,,48.058
+train,11,11,ORB,,1.252
+train,11,11,XFeat baseline,,47.498
+train,11,11,XFeat tuned,,49.108
+train,11,12,ORB,,1.275
+train,11,12,XFeat baseline,,45.209
+train,11,12,XFeat tuned,,47.239
+train,11,13,ORB,,1.241
+train,11,13,XFeat baseline,,48.492
+train,11,13,XFeat tuned,,49.563
+train,11,14,ORB,,1.321
+train,11,14,XFeat baseline,,46.761
+train,11,14,XFeat tuned,,48.152
+train,11,15,ORB,,1.274
+train,11,15,XFeat baseline,,45.607
+train,11,15,XFeat tuned,,47.215
+train,12,0,ORB,,1.329
+train,12,0,XFeat baseline,,48.009
+train,12,0,XFeat tuned,,49.828
+train,12,1,ORB,,1.253
+train,12,1,XFeat baseline,,45.973
+train,12,1,XFeat tuned,,49.268
+train,12,2,ORB,,1.331
+train,12,2,XFeat baseline,,45.689
+train,12,2,XFeat tuned,,46.415
+train,12,3,ORB,,1.263
+train,12,3,XFeat baseline,,45.754
+train,12,3,XFeat tuned,,49.362
+train,12,4,ORB,,1.257
+train,12,4,XFeat baseline,,43.613
+train,12,4,XFeat tuned,,48.473
+train,12,5,ORB,,1.700
+train,12,5,XFeat baseline,,46.099
+train,12,5,XFeat tuned,,47.741
+train,12,6,ORB,,1.286
+train,12,6,XFeat baseline,,47.468
+train,12,6,XFeat tuned,,48.486
+train,12,7,ORB,,1.280
+train,12,7,XFeat baseline,,47.571
+train,12,7,XFeat tuned,,50.032
+train,12,8,ORB,,1.337
+train,12,8,XFeat baseline,,47.293
+train,12,8,XFeat tuned,,60.540
+train,12,9,ORB,,1.280
+train,12,9,XFeat baseline,,51.183
+train,12,9,XFeat tuned,,52.212
+train,12,10,ORB,,1.327
+train,12,10,XFeat baseline,,50.674
+train,12,10,XFeat tuned,,60.458
+train,12,11,ORB,,1.509
+train,12,11,XFeat baseline,,54.369
+train,12,11,XFeat tuned,,59.485
+train,12,12,ORB,,1.280
+train,12,12,XFeat baseline,,55.596
+train,12,12,XFeat tuned,,54.329
+train,12,13,ORB,,1.390
+train,12,13,XFeat baseline,,53.958
+train,12,13,XFeat tuned,,53.301
+train,12,14,ORB,,1.278
+train,12,14,XFeat baseline,,48.814
+train,12,14,XFeat tuned,,52.506
+train,12,15,ORB,,1.320
+train,12,15,XFeat baseline,,46.396
+train,12,15,XFeat tuned,,50.142
+tunnel,0,0,ORB,10.4657,3.745
+tunnel,0,0,XFeat baseline,13.1333,48.932
+tunnel,0,0,XFeat tuned,1.1959,62.951
+tunnel,0,1,ORB,5.8791,2.825
+tunnel,0,1,XFeat baseline,7.0963,44.931
+tunnel,0,1,XFeat tuned,0.9478,59.221
+tunnel,0,2,ORB,5.2229,2.718
+tunnel,0,2,XFeat baseline,13.1640,47.048
+tunnel,0,2,XFeat tuned,1.3698,60.758
+tunnel,0,3,ORB,2.6275,2.838
+tunnel,0,3,XFeat baseline,2.8537,46.028
+tunnel,0,3,XFeat tuned,0.7992,61.910
+tunnel,0,4,ORB,4.2470,2.692
+tunnel,0,4,XFeat baseline,13.7344,46.147
+tunnel,0,4,XFeat tuned,0.8827,63.428
+tunnel,0,5,ORB,4.5515,2.711
+tunnel,0,5,XFeat baseline,11.9897,45.883
+tunnel,0,5,XFeat tuned,1.1325,59.894
+tunnel,0,6,ORB,9.1829,2.904
+tunnel,0,6,XFeat baseline,,45.389
+tunnel,0,6,XFeat tuned,1.5852,58.298
+tunnel,0,7,ORB,3.0548,2.728
+tunnel,0,7,XFeat baseline,31.2015,46.683
+tunnel,0,7,XFeat tuned,2.1780,62.059
+tunnel,0,8,ORB,2.3372,2.896
+tunnel,0,8,XFeat baseline,8.9860,47.229
+tunnel,0,8,XFeat tuned,0.8122,59.054
+tunnel,0,9,ORB,6.5491,2.775
+tunnel,0,9,XFeat baseline,25.4476,47.372
+tunnel,0,9,XFeat tuned,0.9366,62.037
+tunnel,0,10,ORB,4.1231,2.848
+tunnel,0,10,XFeat baseline,2.9832,44.171
+tunnel,0,10,XFeat tuned,1.0169,59.437
+tunnel,0,11,ORB,9.6833,2.646
+tunnel,0,11,XFeat baseline,4.2612,45.604
+tunnel,0,11,XFeat tuned,1.2472,61.674
+tunnel,0,12,ORB,5.0358,2.734
+tunnel,0,12,XFeat baseline,13.5251,46.451
+tunnel,0,12,XFeat tuned,0.9753,57.306
+tunnel,0,13,ORB,3.5385,3.923
+tunnel,0,13,XFeat baseline,75.5328,50.782
+tunnel,0,13,XFeat tuned,1.7419,58.761
+tunnel,0,14,ORB,13.5495,2.913
+tunnel,0,14,XFeat baseline,6.2323,45.812
+tunnel,0,14,XFeat tuned,1.6792,58.480
+tunnel,0,15,ORB,2.8469,2.806
+tunnel,0,15,XFeat baseline,5.4153,45.484
+tunnel,0,15,XFeat tuned,0.9140,57.509
+tunnel,1,0,ORB,17.2431,2.801
+tunnel,1,0,XFeat baseline,51.5226,50.358
+tunnel,1,0,XFeat tuned,2.5512,54.277
+tunnel,1,1,ORB,3.6615,2.726
+tunnel,1,1,XFeat baseline,100.1233,47.199
+tunnel,1,1,XFeat tuned,1.5188,56.760
+tunnel,1,2,ORB,11.3762,2.886
+tunnel,1,2,XFeat baseline,71.1118,47.507
+tunnel,1,2,XFeat tuned,1.8595,59.026
+tunnel,1,3,ORB,10.0102,2.559
+tunnel,1,3,XFeat baseline,33.9271,46.824
+tunnel,1,3,XFeat tuned,1.2106,56.435
+tunnel,1,4,ORB,18.3554,2.864
+tunnel,1,4,XFeat baseline,39.0134,47.708
+tunnel,1,4,XFeat tuned,1.5859,57.081
+tunnel,1,5,ORB,8.6198,2.684
+tunnel,1,5,XFeat baseline,13.6065,46.190
+tunnel,1,5,XFeat tuned,1.4375,56.768
+tunnel,1,6,ORB,25.7266,2.806
+tunnel,1,6,XFeat baseline,122.0341,53.866
+tunnel,1,6,XFeat tuned,1.4843,57.664
+tunnel,1,7,ORB,8.4381,2.642
+tunnel,1,7,XFeat baseline,240.0387,50.516
+tunnel,1,7,XFeat tuned,1.9918,61.967
+tunnel,1,8,ORB,16.3230,2.722
+tunnel,1,8,XFeat baseline,366.7699,46.410
+tunnel,1,8,XFeat tuned,1.9643,57.555
+tunnel,1,9,ORB,28.7776,2.829
+tunnel,1,9,XFeat baseline,82.8628,48.863
+tunnel,1,9,XFeat tuned,1.2376,55.645
+tunnel,1,10,ORB,8.1949,2.629
+tunnel,1,10,XFeat baseline,72.4023,49.533
+tunnel,1,10,XFeat tuned,0.5700,56.534
+tunnel,1,11,ORB,20.6580,2.689
+tunnel,1,11,XFeat baseline,5.5411,45.661
+tunnel,1,11,XFeat tuned,1.1719,53.270
+tunnel,1,12,ORB,7.1997,2.615
+tunnel,1,12,XFeat baseline,248.5275,47.811
+tunnel,1,12,XFeat tuned,1.3356,56.279
+tunnel,1,13,ORB,6.3170,2.665
+tunnel,1,13,XFeat baseline,,43.418
+tunnel,1,13,XFeat tuned,1.5137,55.048
+tunnel,1,14,ORB,27.4597,2.772
+tunnel,1,14,XFeat baseline,841.8184,51.153
+tunnel,1,14,XFeat tuned,1.7474,57.425
+tunnel,1,15,ORB,12.4809,3.269
+tunnel,1,15,XFeat baseline,30.8993,48.277
+tunnel,1,15,XFeat tuned,1.1933,57.157
+tunnel,2,0,ORB,25.3527,2.471
+tunnel,2,0,XFeat baseline,,44.090
+tunnel,2,0,XFeat tuned,1.3335,51.630
+tunnel,2,1,ORB,18.4968,2.505
+tunnel,2,1,XFeat baseline,,46.724
+tunnel,2,1,XFeat tuned,1.2571,52.380
+tunnel,2,2,ORB,44.8472,2.515
+tunnel,2,2,XFeat baseline,,45.521
+tunnel,2,2,XFeat tuned,1.1103,52.695
+tunnel,2,3,ORB,24.9249,2.455
+tunnel,2,3,XFeat baseline,,47.523
+tunnel,2,3,XFeat tuned,4.9701,51.657
+tunnel,2,4,ORB,41.8258,2.629
+tunnel,2,4,XFeat baseline,,47.616
+tunnel,2,4,XFeat tuned,2.4033,56.823
+tunnel,2,5,ORB,28.4777,2.551
+tunnel,2,5,XFeat baseline,,44.227
+tunnel,2,5,XFeat tuned,2.8095,50.582
+tunnel,2,6,ORB,76.8104,2.694
+tunnel,2,6,XFeat baseline,,46.861
+tunnel,2,6,XFeat tuned,4.0070,52.499
+tunnel,2,7,ORB,34.6989,2.610
+tunnel,2,7,XFeat baseline,,48.107
+tunnel,2,7,XFeat tuned,3.2399,49.762
+tunnel,2,8,ORB,52.5927,2.553
+tunnel,2,8,XFeat baseline,,46.462
+tunnel,2,8,XFeat tuned,1.7467,49.881
+tunnel,2,9,ORB,40.3789,2.645
+tunnel,2,9,XFeat baseline,,78.266
+tunnel,2,9,XFeat tuned,1.9088,63.814
+tunnel,2,10,ORB,9.3606,2.486
+tunnel,2,10,XFeat baseline,,44.676
+tunnel,2,10,XFeat tuned,4.6088,51.776
+tunnel,2,11,ORB,14.3435,2.523
+tunnel,2,11,XFeat baseline,,45.171
+tunnel,2,11,XFeat tuned,3.4347,51.169
+tunnel,2,12,ORB,27.6062,2.690
+tunnel,2,12,XFeat baseline,,45.439
+tunnel,2,12,XFeat tuned,3.0773,54.722
+tunnel,2,13,ORB,11.4344,2.534
+tunnel,2,13,XFeat baseline,,45.897
+tunnel,2,13,XFeat tuned,0.9852,52.009
+tunnel,2,14,ORB,27.3886,2.703
+tunnel,2,14,XFeat baseline,,43.813
+tunnel,2,14,XFeat tuned,3.1565,55.258
+tunnel,2,15,ORB,26.9566,2.713
+tunnel,2,15,XFeat baseline,,47.499
+tunnel,2,15,XFeat tuned,2.4168,54.295
+tunnel,3,0,ORB,41.6690,2.499
+tunnel,3,0,XFeat baseline,,46.631
+tunnel,3,0,XFeat tuned,5.4849,49.209
+tunnel,3,1,ORB,67.9798,2.583
+tunnel,3,1,XFeat baseline,,45.528
+tunnel,3,1,XFeat tuned,13.0456,51.345
+tunnel,3,2,ORB,87.3706,2.407
+tunnel,3,2,XFeat baseline,,46.902
+tunnel,3,2,XFeat tuned,8.4048,50.249
+tunnel,3,3,ORB,56.6158,2.645
+tunnel,3,3,XFeat baseline,,53.026
+tunnel,3,3,XFeat tuned,17.7781,49.469
+tunnel,3,4,ORB,67.3534,2.717
+tunnel,3,4,XFeat baseline,,44.948
+tunnel,3,4,XFeat tuned,8.2267,49.829
+tunnel,3,5,ORB,179.9292,2.632
+tunnel,3,5,XFeat baseline,,44.535
+tunnel,3,5,XFeat tuned,6.8851,49.098
+tunnel,3,6,ORB,38.9685,2.578
+tunnel,3,6,XFeat baseline,,44.950
+tunnel,3,6,XFeat tuned,9.6102,53.819
+tunnel,3,7,ORB,65.9270,2.459
+tunnel,3,7,XFeat baseline,,47.091
+tunnel,3,7,XFeat tuned,5.0355,46.636
+tunnel,3,8,ORB,10.7358,2.724
+tunnel,3,8,XFeat baseline,,44.211
+tunnel,3,8,XFeat tuned,4.6677,48.597
+tunnel,3,9,ORB,11.1761,3.057
+tunnel,3,9,XFeat baseline,,45.910
+tunnel,3,9,XFeat tuned,24.6740,46.987
+tunnel,3,10,ORB,79.9325,2.794
+tunnel,3,10,XFeat baseline,,45.168
+tunnel,3,10,XFeat tuned,11.6554,48.876
+tunnel,3,11,ORB,10.9998,2.783
+tunnel,3,11,XFeat baseline,,46.178
+tunnel,3,11,XFeat tuned,7.4902,49.277
+tunnel,3,12,ORB,12.6263,3.422
+tunnel,3,12,XFeat baseline,,50.231
+tunnel,3,12,XFeat tuned,15.0331,51.558
+tunnel,3,13,ORB,82.6402,2.848
+tunnel,3,13,XFeat baseline,,49.420
+tunnel,3,13,XFeat tuned,10.9363,54.685
+tunnel,3,14,ORB,67.3621,2.638
+tunnel,3,14,XFeat baseline,,56.934
+tunnel,3,14,XFeat tuned,3.3748,59.018
+tunnel,3,15,ORB,77.9253,2.840
+tunnel,3,15,XFeat baseline,,54.105
+tunnel,3,15,XFeat tuned,4.2252,59.352
+tunnel,4,0,ORB,88.5127,2.787
+tunnel,4,0,XFeat baseline,,51.268
+tunnel,4,0,XFeat tuned,15.9133,55.305
+tunnel,4,1,ORB,168.5497,2.848
+tunnel,4,1,XFeat baseline,,50.861
+tunnel,4,1,XFeat tuned,16.8285,52.208
+tunnel,4,2,ORB,27.9504,2.706
+tunnel,4,2,XFeat baseline,,50.293
+tunnel,4,2,XFeat tuned,14.0074,54.244
+tunnel,4,3,ORB,62.1809,2.744
+tunnel,4,3,XFeat baseline,,48.410
+tunnel,4,3,XFeat tuned,15.4130,56.382
+tunnel,4,4,ORB,654.2158,2.890
+tunnel,4,4,XFeat baseline,,51.667
+tunnel,4,4,XFeat tuned,21.1541,51.908
+tunnel,4,5,ORB,206.0743,2.656
+tunnel,4,5,XFeat baseline,,47.006
+tunnel,4,5,XFeat tuned,84.7534,51.958
+tunnel,4,6,ORB,388.7043,2.531
+tunnel,4,6,XFeat baseline,,48.675
+tunnel,4,6,XFeat tuned,34.2278,51.190
+tunnel,4,7,ORB,19.7056,2.675
+tunnel,4,7,XFeat baseline,,43.908
+tunnel,4,7,XFeat tuned,23.9671,48.760
+tunnel,4,8,ORB,31.3168,2.475
+tunnel,4,8,XFeat baseline,,44.845
+tunnel,4,8,XFeat tuned,19.0237,50.463
+tunnel,4,9,ORB,28.2213,3.208
+tunnel,4,9,XFeat baseline,,49.176
+tunnel,4,9,XFeat tuned,,52.790
+tunnel,4,10,ORB,129.8925,2.624
+tunnel,4,10,XFeat baseline,,45.462
+tunnel,4,10,XFeat tuned,45.6578,46.982
+tunnel,4,11,ORB,164.3195,2.494
+tunnel,4,11,XFeat baseline,,44.755
+tunnel,4,11,XFeat tuned,57.7812,49.244
+tunnel,4,12,ORB,37.7554,2.540
+tunnel,4,12,XFeat baseline,,46.845
+tunnel,4,12,XFeat tuned,,47.965
+tunnel,4,13,ORB,74.0161,2.571
+tunnel,4,13,XFeat baseline,,45.849
+tunnel,4,13,XFeat tuned,37.0554,50.261
+tunnel,4,14,ORB,183.2231,2.687
+tunnel,4,14,XFeat baseline,,46.175
+tunnel,4,14,XFeat tuned,8.3427,47.794
+tunnel,4,15,ORB,38.4292,2.476
+tunnel,4,15,XFeat baseline,,48.092
+tunnel,4,15,XFeat tuned,5.9973,47.914
+tunnel,5,0,ORB,510.9868,2.640
+tunnel,5,0,XFeat baseline,,44.776
+tunnel,5,0,XFeat tuned,197.6768,48.736
+tunnel,5,1,ORB,,2.780
+tunnel,5,1,XFeat baseline,,45.958
+tunnel,5,1,XFeat tuned,,51.278
+tunnel,5,2,ORB,490.5513,2.616
+tunnel,5,2,XFeat baseline,,46.956
+tunnel,5,2,XFeat tuned,,51.254
+tunnel,5,3,ORB,77.9081,2.721
+tunnel,5,3,XFeat baseline,,47.100
+tunnel,5,3,XFeat tuned,78.8132,47.017
+tunnel,5,4,ORB,64.9251,2.995
+tunnel,5,4,XFeat baseline,,49.233
+tunnel,5,4,XFeat tuned,,48.667
+tunnel,5,5,ORB,,2.022
+tunnel,5,5,XFeat baseline,,46.138
+tunnel,5,5,XFeat tuned,,50.882
+tunnel,5,6,ORB,794.6013,3.526
+tunnel,5,6,XFeat baseline,,45.425
+tunnel,5,6,XFeat tuned,,51.309
+tunnel,5,7,ORB,,1.907
+tunnel,5,7,XFeat baseline,,43.640
+tunnel,5,7,XFeat tuned,,47.968
+tunnel,5,8,ORB,52.5135,2.755
+tunnel,5,8,XFeat baseline,,45.159
+tunnel,5,8,XFeat tuned,,47.414
+tunnel,5,9,ORB,171.0404,2.594
+tunnel,5,9,XFeat baseline,,46.177
+tunnel,5,9,XFeat tuned,,46.832
+tunnel,5,10,ORB,97.2316,2.480
+tunnel,5,10,XFeat baseline,,44.312
+tunnel,5,10,XFeat tuned,,49.727
+tunnel,5,11,ORB,528.4848,2.776
+tunnel,5,11,XFeat baseline,,43.767
+tunnel,5,11,XFeat tuned,,48.112
+tunnel,5,12,ORB,,3.434
+tunnel,5,12,XFeat baseline,,45.718
+tunnel,5,12,XFeat tuned,,48.350
+tunnel,5,13,ORB,,1.949
+tunnel,5,13,XFeat baseline,,46.982
+tunnel,5,13,XFeat tuned,,48.760
+tunnel,5,14,ORB,252.0685,3.319
+tunnel,5,14,XFeat baseline,,51.014
+tunnel,5,14,XFeat tuned,,51.377
+tunnel,5,15,ORB,,1.933
+tunnel,5,15,XFeat baseline,,63.082
+tunnel,5,15,XFeat tuned,,58.096
+tunnel,6,0,ORB,,2.189
+tunnel,6,0,XFeat baseline,,51.552
+tunnel,6,0,XFeat tuned,,54.118
+tunnel,6,1,ORB,,3.239
+tunnel,6,1,XFeat baseline,,51.514
+tunnel,6,1,XFeat tuned,,55.611
+tunnel,6,2,ORB,,2.176
+tunnel,6,2,XFeat baseline,,54.043
+tunnel,6,2,XFeat tuned,,56.411
+tunnel,6,3,ORB,,2.313
+tunnel,6,3,XFeat baseline,,60.111
+tunnel,6,3,XFeat tuned,,59.099
+tunnel,6,4,ORB,,2.863
+tunnel,6,4,XFeat baseline,,50.075
+tunnel,6,4,XFeat tuned,,56.023
+tunnel,6,5,ORB,,2.723
+tunnel,6,5,XFeat baseline,,47.960
+tunnel,6,5,XFeat tuned,,53.020
+tunnel,6,6,ORB,,2.086
+tunnel,6,6,XFeat baseline,,51.099
+tunnel,6,6,XFeat tuned,,57.784
+tunnel,6,7,ORB,,2.163
+tunnel,6,7,XFeat baseline,,55.389
+tunnel,6,7,XFeat tuned,,64.203
+tunnel,6,8,ORB,,2.143
+tunnel,6,8,XFeat baseline,,48.614
+tunnel,6,8,XFeat tuned,,50.892
+tunnel,6,9,ORB,,2.670
+tunnel,6,9,XFeat baseline,,46.201
+tunnel,6,9,XFeat tuned,,48.668
+tunnel,6,10,ORB,,1.879
+tunnel,6,10,XFeat baseline,,46.477
+tunnel,6,10,XFeat tuned,,62.898
+tunnel,6,11,ORB,252.2447,2.624
+tunnel,6,11,XFeat baseline,,52.230
+tunnel,6,11,XFeat tuned,,53.417
+tunnel,6,12,ORB,,2.027
+tunnel,6,12,XFeat baseline,,51.945
+tunnel,6,12,XFeat tuned,,58.435
+tunnel,6,13,ORB,,2.217
+tunnel,6,13,XFeat baseline,,53.234
+tunnel,6,13,XFeat tuned,,52.074
+tunnel,6,14,ORB,,2.133
+tunnel,6,14,XFeat baseline,,50.845
+tunnel,6,14,XFeat tuned,,58.623
+tunnel,6,15,ORB,,2.163
+tunnel,6,15,XFeat baseline,,62.462
+tunnel,6,15,XFeat tuned,,58.202
+tunnel,7,0,ORB,,2.527
+tunnel,7,0,XFeat baseline,,56.397
+tunnel,7,0,XFeat tuned,,61.613
+tunnel,7,1,ORB,,2.169
+tunnel,7,1,XFeat baseline,,58.018
+tunnel,7,1,XFeat tuned,,55.602
+tunnel,7,2,ORB,,2.797
+tunnel,7,2,XFeat baseline,,48.637
+tunnel,7,2,XFeat tuned,,56.986
+tunnel,7,3,ORB,,2.434
+tunnel,7,3,XFeat baseline,,57.396
+tunnel,7,3,XFeat tuned,,52.948
+tunnel,7,4,ORB,,1.828
+tunnel,7,4,XFeat baseline,,53.572
+tunnel,7,4,XFeat tuned,,51.462
+tunnel,7,5,ORB,,2.640
+tunnel,7,5,XFeat baseline,,49.555
+tunnel,7,5,XFeat tuned,,48.701
+tunnel,7,6,ORB,,1.965
+tunnel,7,6,XFeat baseline,,52.120
+tunnel,7,6,XFeat tuned,,52.265
+tunnel,7,7,ORB,,1.922
+tunnel,7,7,XFeat baseline,,46.983
+tunnel,7,7,XFeat tuned,,49.274
+tunnel,7,8,ORB,,2.657
+tunnel,7,8,XFeat baseline,,46.810
+tunnel,7,8,XFeat tuned,,49.767
+tunnel,7,9,ORB,,2.834
+tunnel,7,9,XFeat baseline,,48.389
+tunnel,7,9,XFeat tuned,,49.413
+tunnel,7,10,ORB,,1.956
+tunnel,7,10,XFeat baseline,,47.643
+tunnel,7,10,XFeat tuned,,48.196
+tunnel,7,11,ORB,,2.698
+tunnel,7,11,XFeat baseline,,46.603
+tunnel,7,11,XFeat tuned,,51.999
+tunnel,7,12,ORB,,1.934
+tunnel,7,12,XFeat baseline,,46.754
+tunnel,7,12,XFeat tuned,,51.915
+tunnel,7,13,ORB,,1.929
+tunnel,7,13,XFeat baseline,,46.638
+tunnel,7,13,XFeat tuned,,49.524
+tunnel,7,14,ORB,,1.929
+tunnel,7,14,XFeat baseline,,47.551
+tunnel,7,14,XFeat tuned,,49.297
+tunnel,7,15,ORB,,1.903
+tunnel,7,15,XFeat baseline,,48.086
+tunnel,7,15,XFeat tuned,,47.876
+tunnel,8,0,ORB,,2.476
+tunnel,8,0,XFeat baseline,,50.954
+tunnel,8,0,XFeat tuned,,51.442
+tunnel,8,1,ORB,,1.877
+tunnel,8,1,XFeat baseline,,50.002
+tunnel,8,1,XFeat tuned,,51.434
+tunnel,8,2,ORB,,1.984
+tunnel,8,2,XFeat baseline,,49.837
+tunnel,8,2,XFeat tuned,,56.518
+tunnel,8,3,ORB,,1.920
+tunnel,8,3,XFeat baseline,,48.374
+tunnel,8,3,XFeat tuned,,49.141
+tunnel,8,4,ORB,,2.051
+tunnel,8,4,XFeat baseline,,48.022
+tunnel,8,4,XFeat tuned,,48.614
+tunnel,8,5,ORB,,1.851
+tunnel,8,5,XFeat baseline,,47.676
+tunnel,8,5,XFeat tuned,,49.906
+tunnel,8,6,ORB,,1.399
+tunnel,8,6,XFeat baseline,,49.898
+tunnel,8,6,XFeat tuned,,52.661
+tunnel,8,7,ORB,,2.110
+tunnel,8,7,XFeat baseline,,48.194
+tunnel,8,7,XFeat tuned,,50.748
+tunnel,8,8,ORB,,2.845
+tunnel,8,8,XFeat baseline,,46.541
+tunnel,8,8,XFeat tuned,,50.466
+tunnel,8,9,ORB,,2.693
+tunnel,8,9,XFeat baseline,,47.480
+tunnel,8,9,XFeat tuned,,49.836
+tunnel,8,10,ORB,,1.944
+tunnel,8,10,XFeat baseline,,48.187
+tunnel,8,10,XFeat tuned,,49.484
+tunnel,8,11,ORB,,2.728
+tunnel,8,11,XFeat baseline,,47.731
+tunnel,8,11,XFeat tuned,,49.997
+tunnel,8,12,ORB,,1.850
+tunnel,8,12,XFeat baseline,,49.003
+tunnel,8,12,XFeat tuned,,49.642
+tunnel,8,13,ORB,,1.883
+tunnel,8,13,XFeat baseline,,46.641
+tunnel,8,13,XFeat tuned,,51.627
+tunnel,8,14,ORB,,1.941
+tunnel,8,14,XFeat baseline,,48.565
+tunnel,8,14,XFeat tuned,,50.223
+tunnel,8,15,ORB,,1.941
+tunnel,8,15,XFeat baseline,,47.090
+tunnel,8,15,XFeat tuned,,48.628
+tunnel,9,0,ORB,,1.916
+tunnel,9,0,XFeat baseline,,49.187
+tunnel,9,0,XFeat tuned,,49.918
+tunnel,9,1,ORB,,1.253
+tunnel,9,1,XFeat baseline,,48.035
+tunnel,9,1,XFeat tuned,,49.480
+tunnel,9,2,ORB,,1.995
+tunnel,9,2,XFeat baseline,,46.510
+tunnel,9,2,XFeat tuned,,47.834
+tunnel,9,3,ORB,,1.325
+tunnel,9,3,XFeat baseline,,46.729
+tunnel,9,3,XFeat tuned,,49.965
+tunnel,9,4,ORB,,1.226
+tunnel,9,4,XFeat baseline,,46.189
+tunnel,9,4,XFeat tuned,,50.879
+tunnel,9,5,ORB,,1.892
+tunnel,9,5,XFeat baseline,,48.174
+tunnel,9,5,XFeat tuned,,48.898
+tunnel,9,6,ORB,,1.275
+tunnel,9,6,XFeat baseline,,47.519
+tunnel,9,6,XFeat tuned,,49.824
+tunnel,9,7,ORB,,1.836
+tunnel,9,7,XFeat baseline,,48.459
+tunnel,9,7,XFeat tuned,,49.126
+tunnel,9,8,ORB,,1.877
+tunnel,9,8,XFeat baseline,,46.450
+tunnel,9,8,XFeat tuned,,50.925
+tunnel,9,9,ORB,,1.256
+tunnel,9,9,XFeat baseline,,46.382
+tunnel,9,9,XFeat tuned,,51.362
+tunnel,9,10,ORB,,1.833
+tunnel,9,10,XFeat baseline,,49.070
+tunnel,9,10,XFeat tuned,,49.205
+tunnel,9,11,ORB,,1.837
+tunnel,9,11,XFeat baseline,,47.528
+tunnel,9,11,XFeat tuned,,48.376
+tunnel,9,12,ORB,,1.956
+tunnel,9,12,XFeat baseline,,46.654
+tunnel,9,12,XFeat tuned,,49.766
+tunnel,9,13,ORB,,1.894
+tunnel,9,13,XFeat baseline,,46.610
+tunnel,9,13,XFeat tuned,,51.159
+tunnel,9,14,ORB,,1.850
+tunnel,9,14,XFeat baseline,,46.639
+tunnel,9,14,XFeat tuned,,48.638
+tunnel,9,15,ORB,,1.301
+tunnel,9,15,XFeat baseline,,47.584
+tunnel,9,15,XFeat tuned,,50.461
+tunnel,10,0,ORB,,1.258
+tunnel,10,0,XFeat baseline,,45.938
+tunnel,10,0,XFeat tuned,,50.908
+tunnel,10,1,ORB,,1.471
+tunnel,10,1,XFeat baseline,,57.609
+tunnel,10,1,XFeat tuned,,51.333
+tunnel,10,2,ORB,,1.372
+tunnel,10,2,XFeat baseline,,51.985
+tunnel,10,2,XFeat tuned,,52.585
+tunnel,10,3,ORB,,1.446
+tunnel,10,3,XFeat baseline,,51.990
+tunnel,10,3,XFeat tuned,,52.237
+tunnel,10,4,ORB,,1.307
+tunnel,10,4,XFeat baseline,,49.267
+tunnel,10,4,XFeat tuned,,51.237
+tunnel,10,5,ORB,,1.298
+tunnel,10,5,XFeat baseline,,48.748
+tunnel,10,5,XFeat tuned,,52.148
+tunnel,10,6,ORB,,1.322
+tunnel,10,6,XFeat baseline,,48.852
+tunnel,10,6,XFeat tuned,,52.264
+tunnel,10,7,ORB,,1.321
+tunnel,10,7,XFeat baseline,,52.839
+tunnel,10,7,XFeat tuned,,52.867
+tunnel,10,8,ORB,,1.322
+tunnel,10,8,XFeat baseline,,53.288
+tunnel,10,8,XFeat tuned,,51.648
+tunnel,10,9,ORB,,1.383
+tunnel,10,9,XFeat baseline,,48.001
+tunnel,10,9,XFeat tuned,,51.795
+tunnel,10,10,ORB,,1.259
+tunnel,10,10,XFeat baseline,,50.603
+tunnel,10,10,XFeat tuned,,51.759
+tunnel,10,11,ORB,,1.308
+tunnel,10,11,XFeat baseline,,47.487
+tunnel,10,11,XFeat tuned,,50.188
+tunnel,10,12,ORB,,1.368
+tunnel,10,12,XFeat baseline,,47.112
+tunnel,10,12,XFeat tuned,,49.039
+tunnel,10,13,ORB,,1.272
+tunnel,10,13,XFeat baseline,,50.879
+tunnel,10,13,XFeat tuned,,53.683
+tunnel,10,14,ORB,,1.355
+tunnel,10,14,XFeat baseline,,47.927
+tunnel,10,14,XFeat tuned,,50.638
+tunnel,10,15,ORB,,1.405
+tunnel,10,15,XFeat baseline,,50.305
+tunnel,10,15,XFeat tuned,,51.436
+tunnel,11,0,ORB,,1.346
+tunnel,11,0,XFeat baseline,,51.820
+tunnel,11,0,XFeat tuned,,64.484
+tunnel,11,1,ORB,,1.533
+tunnel,11,1,XFeat baseline,,58.811
+tunnel,11,1,XFeat tuned,,71.065
+tunnel,11,2,ORB,,2.225
+tunnel,11,2,XFeat baseline,,82.170
+tunnel,11,2,XFeat tuned,,80.442
+tunnel,11,3,ORB,,1.819
+tunnel,11,3,XFeat baseline,,73.221
+tunnel,11,3,XFeat tuned,,64.321
+tunnel,11,4,ORB,,1.691
+tunnel,11,4,XFeat baseline,,60.148
+tunnel,11,4,XFeat tuned,,63.246
+tunnel,11,5,ORB,,1.406
+tunnel,11,5,XFeat baseline,,61.501
+tunnel,11,5,XFeat tuned,,65.384
+tunnel,11,6,ORB,,1.503
+tunnel,11,6,XFeat baseline,,62.873
+tunnel,11,6,XFeat tuned,,68.313
+tunnel,11,7,ORB,,1.880
+tunnel,11,7,XFeat baseline,,67.346
+tunnel,11,7,XFeat tuned,,66.340
+tunnel,11,8,ORB,,1.879
+tunnel,11,8,XFeat baseline,,58.289
+tunnel,11,8,XFeat tuned,,60.999
+tunnel,11,9,ORB,,1.641
+tunnel,11,9,XFeat baseline,,59.317
+tunnel,11,9,XFeat tuned,,63.341
+tunnel,11,10,ORB,,2.107
+tunnel,11,10,XFeat baseline,,83.476
+tunnel,11,10,XFeat tuned,,63.778
+tunnel,11,11,ORB,,1.591
+tunnel,11,11,XFeat baseline,,59.872
+tunnel,11,11,XFeat tuned,,75.575
+tunnel,11,12,ORB,,2.018
+tunnel,11,12,XFeat baseline,,68.178
+tunnel,11,12,XFeat tuned,,79.510
+tunnel,11,13,ORB,,2.171
+tunnel,11,13,XFeat baseline,,82.458
+tunnel,11,13,XFeat tuned,,81.915
+tunnel,11,14,ORB,,1.785
+tunnel,11,14,XFeat baseline,,97.464
+tunnel,11,14,XFeat tuned,,91.955
+tunnel,11,15,ORB,,2.656
+tunnel,11,15,XFeat baseline,,96.419
+tunnel,11,15,XFeat tuned,,70.894
+tunnel,12,0,ORB,,2.089
+tunnel,12,0,XFeat baseline,,76.166
+tunnel,12,0,XFeat tuned,,76.947
+tunnel,12,1,ORB,,1.594
+tunnel,12,1,XFeat baseline,,68.886
+tunnel,12,1,XFeat tuned,,88.809
+tunnel,12,2,ORB,,2.049
+tunnel,12,2,XFeat baseline,,78.400
+tunnel,12,2,XFeat tuned,,76.132
+tunnel,12,3,ORB,,1.779
+tunnel,12,3,XFeat baseline,,77.644
+tunnel,12,3,XFeat tuned,,78.124
+tunnel,12,4,ORB,,1.953
+tunnel,12,4,XFeat baseline,,74.763
+tunnel,12,4,XFeat tuned,,75.058
+tunnel,12,5,ORB,,1.432
+tunnel,12,5,XFeat baseline,,74.966
+tunnel,12,5,XFeat tuned,,71.283
+tunnel,12,6,ORB,,1.526
+tunnel,12,6,XFeat baseline,,78.989
+tunnel,12,6,XFeat tuned,,78.784
+tunnel,12,7,ORB,,1.664
+tunnel,12,7,XFeat baseline,,70.693
+tunnel,12,7,XFeat tuned,,72.773
+tunnel,12,8,ORB,,1.626
+tunnel,12,8,XFeat baseline,,71.119
+tunnel,12,8,XFeat tuned,,68.719
+tunnel,12,9,ORB,,1.873
+tunnel,12,9,XFeat baseline,,74.810
+tunnel,12,9,XFeat tuned,,72.146
+tunnel,12,10,ORB,,1.597
+tunnel,12,10,XFeat baseline,,73.063
+tunnel,12,10,XFeat tuned,,77.582
+tunnel,12,11,ORB,,1.826
+tunnel,12,11,XFeat baseline,,63.149
+tunnel,12,11,XFeat tuned,,79.367
+tunnel,12,12,ORB,,1.784
+tunnel,12,12,XFeat baseline,,78.150
+tunnel,12,12,XFeat tuned,,77.181
+tunnel,12,13,ORB,,1.872
+tunnel,12,13,XFeat baseline,,71.598
+tunnel,12,13,XFeat tuned,,78.168
+tunnel,12,14,ORB,,1.451
+tunnel,12,14,XFeat baseline,,68.427
+tunnel,12,14,XFeat tuned,,77.323
+tunnel,12,15,ORB,,1.504
+tunnel,12,15,XFeat baseline,,77.571
+tunnel,12,15,XFeat tuned,,70.850

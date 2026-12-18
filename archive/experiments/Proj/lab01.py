@@ -1,3 +1,4 @@
+from pathlib import Path
 import cv2
 import numpy as np
 
@@ -11,13 +12,14 @@ dist_coeffs = np.array(
     dtype=np.float32,
 )
 
+assets = Path(__file__).resolve().parents[3] / "assets"
 cap = cv2.VideoCapture(1)
 
 # address = 'http://192.168.29.118:8080/video'
 # cap.open(address)
-imgTarget = cv2.imread("C:/Users/khanh/Desktop/IITM/DSA_ry/D06ss/Agu/Proj/Image01.jpg")
+imgTarget = cv2.imread(str(assets / "images/chameleon.jpg"))
 
-myVid = cv2.VideoCapture("chameleonspedup.mp4")
+myVid = cv2.VideoCapture(str(assets / "video/chameleonspedup.mp4"))
 # detection of image if it is present then video will play
 detection = False
 frameCounter = 0
