@@ -1,8 +1,10 @@
 # Target Studio
 
-**[Download the Android APK](https://raw.githubusercontent.com/hanzalaareeb/Augmented-Reality-Feature-Matching/main/downloads/target-studio-1.0.apk)** · [SHA-256 checksum](downloads/SHA256SUMS) · [Build and install](android/README.md)
+**[Build and install the Android camera preview (v1.1)](android/README.md)**
 
-Open the APK on a 64-bit Android 7.0+ phone and launch **Target Studio**. Choose **Chameleon** or **Wave** to watch XFeat acquire the moving print and optical flow keep a 3D character attached. The app shows live frame rate, process memory and mean corner error. Both demos run offline with bundled photos.
+Open the APK on a 64-bit Android 7.0+ phone and launch **Target Studio**. Tap **Camera**, allow access, and aim the guide at a flat area with distinct details, such as a book cover. Tap **Use surface** to anchor the animated character to that patch. **Choose another** lets you replace it. Camera mode displays frame rate, process memory and the number of matching points supporting the current pose.
+
+Choose **Chameleon** or **Wave** for a camera-free replay. These bundled scenes also show mean corner error because their motion is known. All three modes run on the device.
 
 ![Wave replay on the Android emulator with live tracker metrics](android/offline-demo.png)
 
@@ -13,7 +15,7 @@ Open the APK on a 64-bit Android 7.0+ phone and launch **Target Studio**. Choose
 | [desktop](desktop) | Python demo, inspection views and fixture generation |
 | [assets](assets) | Reference images, model weights, license and video clips |
 | [benchmarks](benchmarks) | Android probes, accuracy reports, profiles and replay evidence |
-| [downloads](downloads) | Signed phone preview and checksum |
+| [downloads](downloads) | Earlier v1.0 camera-free preview and checksum |
 | [archive](archive) | Original experiments and the Django scaffold |
 
 ## Desktop comparison

@@ -24,6 +24,10 @@ static Mat enhance(const Mat& image, const Ptr<CLAHE>& clahe) {
     return result;
 }
 
+struct EmptyReference : std::runtime_error {
+    EmptyReference() : std::runtime_error("No reference features") {}
+};
+
 struct TargetDetector {
     bool tuned;
     Ptr<Feature2D> detector;
@@ -42,7 +46,7 @@ struct TargetDetector {
             detector = ORB::create(1000, 1.2f, 8, 15);
         }
         detector->detectAndCompute(tuned ? enhance(target, clahe) : target, noArray(), reference, descriptors);
-        if (descriptors.empty()) throw std::runtime_error("No reference features");
+        if (descriptors.empty()) throw EmptyReference();
     }
 
     Mat track(const Mat& image, vector<Point2f>* seedRef = nullptr, vector<Point2f>* seedFrame = nullptr) {

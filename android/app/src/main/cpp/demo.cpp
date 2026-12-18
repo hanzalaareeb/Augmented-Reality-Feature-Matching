@@ -1,6 +1,6 @@
 #include "hybrid_tracker.hpp"
 #include "character_overlay.hpp"
-#include <android/asset_manager_jni.h>
+#include "android_frame.hpp"
 #include <android/bitmap.h>
 #include <jni.h>
 #include <unistd.h>
@@ -8,14 +8,6 @@
 #include <memory>
 
 namespace {
-vector<uchar> readAsset(AAssetManager* assets, const char* name) {
-    std::unique_ptr<AAsset, decltype(&AAsset_close)> file(
-        AAssetManager_open(assets, name, AASSET_MODE_BUFFER), AAsset_close);
-    if (!file) throw std::runtime_error(std::string("Missing asset: ") + name);
-    const auto* bytes = static_cast<const uchar*>(AAsset_getBuffer(file.get()));
-    if (!bytes) throw std::runtime_error("Could not read bundled asset");
-    return {bytes, bytes + AAsset_getLength(file.get())};
-}
 
 struct Scene {
     Mat reference;
@@ -86,28 +78,13 @@ Java_dev_artracker_demo_DemoActivity_render(JNIEnv* env, jclass, jlong handle, j
     auto& scene = *reinterpret_cast<Scene*>(handle);
     double values[2];
     scene.render(values);
-    AndroidBitmapInfo info{};
-    void* pixels = nullptr;
-    if (AndroidBitmap_getInfo(env, bitmap, &info) != ANDROID_BITMAP_RESULT_SUCCESS ||
-        info.format != ANDROID_BITMAP_FORMAT_RGBA_8888 || info.width != 560 || info.height != 336 ||
-        AndroidBitmap_lockPixels(env, bitmap, &pixels) != ANDROID_BITMAP_RESULT_SUCCESS)
-        throw std::runtime_error("Frame buffer unavailable");
-    try {
-        Mat rgba(336,560,CV_8UC4,pixels,info.stride);
-        cvtColor(scene.frame, rgba, COLOR_BGR2RGBA);
-    } catch (...) {
-        AndroidBitmap_unlockPixels(env,bitmap);
-        throw;
-    }
-    AndroidBitmap_unlockPixels(env,bitmap);
+    writeBitmap(env, bitmap, scene.frame);
     env->SetDoubleArrayRegion(stats,0,2,values);
 } catch (const std::exception& error) { fail(env,error); }
 
 extern "C" JNIEXPORT jdouble JNICALL
 Java_dev_artracker_demo_DemoActivity_residentMiB(JNIEnv*, jclass) {
-    long pages, resident;
-    std::ifstream status("/proc/self/statm");
-    return status >> pages >> resident ? resident * double(sysconf(_SC_PAGESIZE)) / 1048576. : -1.;
+    return processRss();
 }
 
 extern "C" JNIEXPORT void JNICALL

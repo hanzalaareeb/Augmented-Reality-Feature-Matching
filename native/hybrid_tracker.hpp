@@ -45,6 +45,8 @@ class HybridTracker {
 public:
     HybridTracker(TargetDetector& xfeat, Size size) : detector(xfeat), referenceSize(size) {}
 
+    size_t inlierCount() const { return previous.size(); }
+
     Mat track(const Mat& frame, std::string& stage) {
         Mat gray, h;
         cvtColor(frame, gray, COLOR_BGR2GRAY);
