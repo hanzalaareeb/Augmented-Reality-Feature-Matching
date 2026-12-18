@@ -10,3 +10,6 @@ set_target_properties(opencv PROPERTIES
 add_executable(tracker_bench tracker_bench.cpp)
 target_compile_features(tracker_bench PRIVATE cxx_std_17)
 target_link_libraries(tracker_bench PRIVATE opencv)
+add_executable(character_bench character_bench.cpp)
+target_compile_features(character_bench PRIVATE cxx_std_17)
+target_link_libraries(character_bench PRIVATE opencv)

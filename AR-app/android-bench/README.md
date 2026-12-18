@@ -17,7 +17,7 @@ The desktop comparison previously constructed both XFeat networks on startup. It
 
 ### What to improve next
 
-1. Run tuned XFeat on a worker for initial detection and reacquisition. Between detections, track the accepted inlier points with pyramidal optical flow and refit the homography. Reacquire when points lose spatial coverage or forward/backward flow disagrees. Validate drift and time-to-reacquire on continuous clips with occlusion. The current benchmark scores independently initialized frames.
+1. The [hybrid character benchmark](../evidence/hybrid-android.md) now runs tuned XFeat for detection and optical flow between detections. For an interactive app, move that tracker to a worker and test on filmed motion with blur and occlusion.
 2. Use a latest-frame queue of length one and timestamp each pose. Render animation on its own clock. Fade an expired anchor while speech continues. On this emulator XFeat exceeded a 33 ms render budget even at median latency.
 3. Profile on a physical ARM64 phone with rendering and audio enabled. Capture p50/p95 tracking time, displayed pose age, missed render deadlines, process PSS, and audio underruns over a sustained session. Include warm-up and thermal behavior. The emulator numbers show functionality and relative cost on this host. [Android memory diagnostics](https://developer.android.com/tools/dumpsys)
 
@@ -66,5 +66,20 @@ $adb = "$sdk/platform-tools/adb.exe"
 & $adb -s $serial shell chmod 755 /data/local/tmp/arbench/tracker_bench
 foreach ($kind in 'orb','xfeat') {
   & $adb -s $serial shell -T "cd /data/local/tmp/arbench && LD_LIBRARY_PATH=. ./tracker_bench $kind < poses.txt"
+}
+```
+
+### Replay continuous motion with the animated character
+
+The same CMake build also produces `character_bench`. It accepts `xfeat` (detect every frame) or `hybrid` (detect and then track the inliers with optical flow). Use the variables and shared libraries from the setup above. The optional output directory captures the actual rendered frames on Android. Rerun with `--sequence wave` to compare the other print.
+
+```powershell
+uv run AR-app/profile_tracker.py motion --sequence chameleon
+& $adb -s $serial push motion/. /data/local/tmp/arbench/
+& $adb -s $serial push "build-$abi/character_bench" /data/local/tmp/arbench/
+& $adb -s $serial shell chmod 755 /data/local/tmp/arbench/character_bench
+foreach ($mode in 'xfeat','hybrid') {
+  & $adb -s $serial shell -T "cd /data/local/tmp/arbench && mkdir -p $mode && LD_LIBRARY_PATH=. ./character_bench $mode $mode < sequence.txt" > "$mode.csv" 2> "$mode.log"
+  & $adb -s $serial pull "/data/local/tmp/arbench/$mode" "./rendered-$mode"
 }
 ```
