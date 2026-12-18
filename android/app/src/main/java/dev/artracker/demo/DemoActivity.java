@@ -133,7 +133,12 @@ public final class DemoActivity extends Activity implements SurfaceHolder.Callba
             if (paused) { status.setText("Paused"); fps.setText("0.0"); }
             styleButtons(); signal();
         });
-        controls.addView(pause,new LinearLayout.LayoutParams(-1,dp(48)));
+        LinearLayout actions = group(false);
+        Button camera = button("Camera", v -> startActivity(new android.content.Intent(this, CameraActivity.class)));
+        camera.setBackground(shape(DARK,10));
+        actions.addView(camera,first);
+        actions.addView(pause,new LinearLayout.LayoutParams(0,dp(48),1));
+        controls.addView(actions);
         styleButtons();
         setContentView(root);
         preview.getHolder().addCallback(this);

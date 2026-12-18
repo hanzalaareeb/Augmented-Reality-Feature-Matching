@@ -3,7 +3,7 @@
 
 // CPU rendering of the beveled head from avatar_preview.py on the virtual 18 cm print.
 class CharacterOverlay {
-    Matx33d camera{640, 0, 280, 0, 640, 168, 0, 0, 1};
+    Matx33d camera;
     vector<Point3f> plane;
     vector<Point3f> mesh;
     using Face = vector<int>;
@@ -11,7 +11,7 @@ class CharacterOverlay {
     Face front;
 
 public:
-    explicit CharacterOverlay(Size size) {
+    explicit CharacterOverlay(Size size, Matx33d projection = {640,0,280, 0,640,168, 0,0,1}) : camera(projection) {
         const float x = .09f, y = x * (size.height - 1) / (size.width - 1);
         plane = {{-x,-y,0},{x,-y,0},{x,y,0},{-x,y,0}};
         const vector<Point2f> outline{{-.032f,-.029f},{.032f,-.029f},{.040f,-.021f},{.040f,.018f},
