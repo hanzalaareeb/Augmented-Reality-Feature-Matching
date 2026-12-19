@@ -12,7 +12,7 @@ struct SurfaceTarget {
     SurfaceTarget(const Mat& patch, const vector<uchar>& model, Size view)
         : detector(patch, true, &model), tracker(detector, patch.size()),
           avatar(patch.size(), {double(std::max(view.width,view.height)),0,(view.width-1)*.5,
-                    0,double(std::max(view.width,view.height)),(view.height-1)*.5,0,0,1}) {
+                    0,double(std::max(view.width,view.height)),(view.height-1)*.5,0,0,1}, SOLVEPNP_ITERATIVE) {
         float w = patch.cols-1, h = patch.rows-1;
         corners = {{0,0},{w,0},{w,h},{0,h}};
     }
@@ -44,6 +44,7 @@ struct CameraScene {
                     for (size_t i=0; i<4; ++i)
                         worst = std::max(worst, norm(predicted[i] - (candidate->corners[i]+Point2f(guide.tl()))));
                     if (isContourConvex(predicted) && worst < .10 * std::min(w,h)) {
+                        candidate->detector.prepareDistanceViews(frame(guide), frame.size());
                         target = std::move(candidate);
                         rejected = false;
                     }

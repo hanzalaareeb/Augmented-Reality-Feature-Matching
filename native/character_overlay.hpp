@@ -4,6 +4,7 @@
 // CPU rendering of the beveled head from avatar_preview.py on the virtual 18 cm print.
 class CharacterOverlay {
     Matx33d camera;
+    SolvePnPMethod poseMethod;
     vector<Point3f> plane;
     vector<Point3f> mesh;
     using Face = vector<int>;
@@ -11,7 +12,8 @@ class CharacterOverlay {
     Face front;
 
 public:
-    explicit CharacterOverlay(Size size, Matx33d projection = {640,0,280, 0,640,168, 0,0,1}) : camera(projection) {
+    explicit CharacterOverlay(Size size, Matx33d projection = {640,0,280, 0,640,168, 0,0,1},
+                              SolvePnPMethod method = SOLVEPNP_IPPE) : camera(projection), poseMethod(method) {
         const float x = .09f, y = x * (size.height - 1) / (size.width - 1);
         plane = {{-x,-y,0},{x,-y,0},{x,y,0},{-x,y,0}};
         const vector<Point2f> outline{{-.032f,-.029f},{.032f,-.029f},{.040f,-.021f},{.040f,.018f},
@@ -33,7 +35,7 @@ public:
     bool draw(Mat& frame, const vector<Point2f>& estimated, double mouth) {
         Vec3d rotation, translation;
         if (!isContourConvex(estimated) || contourArea(estimated) < 16 ||
-            !solvePnP(plane, estimated, camera, noArray(), rotation, translation, false, SOLVEPNP_IPPE) ||
+            !solvePnP(plane, estimated, camera, noArray(), rotation, translation, false, poseMethod) ||
             translation[2] <= .03) return false;
         float opening = float(.001 + .006 * mouth);
         for (int i = 0; i < 4; ++i) mesh[24+i].y = .010f + (i < 2 ? -opening : opening);

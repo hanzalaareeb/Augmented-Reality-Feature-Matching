@@ -15,6 +15,7 @@ import android.provider.Settings;
 import android.util.Size;
 import android.view.SurfaceHolder;
 import android.view.SurfaceView;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
@@ -40,21 +41,28 @@ public final class CameraActivity extends ComponentActivity implements SurfaceHo
         int action, double seconds, double[] metrics);
     private static native void releaseLive(long handle);
 
+    private static final String[] STAGE = {"Aim the box at a flat, textured surface.",
+        "Too little matching detail. Try a patterned area.", "Surface found · XFeat",
+        "Tracking surface · Optical flow", "Looking for your selected surface…"};
+
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private final AtomicInteger action = new AtomicInteger();
     private final Paint paint = new Paint(Paint.FILTER_BITMAP_FLAG);
+    private final Paint textPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Object surfaceGate = new Object();
     private final double[] metrics = new double[3];
     private final ArrayDeque<Long> timestamps = new ArrayDeque<>();
     private SurfaceView preview;
-    private TextView status, readouts;
+    private volatile String frameDescription="Live camera with surface selection guide and character overlay";
+    private TextView status;
     private Button select;
     private ProcessCameraProvider provider;
     private ImageAnalysis analysis;
-    private boolean starting, settingsRequired, hasTarget;
+    private boolean starting, settingsRequired, hasTarget, commandPending;
+    private boolean hasFrame, cameraUnavailable;
     private volatile boolean ready, closed, failed;
     // Only the analysis worker accesses the native handle and pixel buffer.
-    private long handle, lastUpdate;
+    private long handle;
     private int lastState = -1;
     private Bitmap bitmap;
 
@@ -74,10 +82,14 @@ public final class CameraActivity extends ComponentActivity implements SurfaceHo
         });
         TextView title = label(23,0xfff0f5f3); title.setText("Surface camera"); root.addView(title);
         status = label(15,0xffa0e5cc); status.setText("Opening rear camera…"); root.addView(status);
-        preview = new SurfaceView(this);
-        preview.setContentDescription("Live camera with surface selection guide and character overlay");
+        preview = new SurfaceView(this) {
+            @Override public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo info) {
+                super.onInitializeAccessibilityNodeInfo(info);
+                info.setContentDescription(frameDescription);
+            }
+        };
+        preview.setImportantForAccessibility(android.view.View.IMPORTANT_FOR_ACCESSIBILITY_YES);
         root.addView(preview,new LinearLayout.LayoutParams(-1,0,1));
-        readouts = label(15,0xffd7e8e3); root.addView(readouts);
         LinearLayout buttons = new LinearLayout(this);
         select = new Button(this); select.setAllCaps(false); select.setText("Use surface");
         select.setEnabled(false); select.setOnClickListener(v -> selectSurface());
@@ -91,8 +103,12 @@ public final class CameraActivity extends ComponentActivity implements SurfaceHo
     private boolean permitted() {
         return checkSelfPermission(Manifest.permission.CAMERA)==PackageManager.PERMISSION_GRANTED;
     }
+    private void showStatus(String message) {
+        status.setText(message);
+        status.setVisibility(android.view.View.VISIBLE);
+    }
     private void permissionUi() {
-        status.setText("Allow camera access to select a surface.");
+        showStatus("Allow camera access to select a surface.");
         settingsRequired = !shouldShowRequestPermissionRationale(Manifest.permission.CAMERA);
         select.setText(settingsRequired ? "Open settings" : "Allow camera"); select.setEnabled(true);
     }
@@ -111,7 +127,8 @@ public final class CameraActivity extends ComponentActivity implements SurfaceHo
             else requestPermissions(new String[]{Manifest.permission.CAMERA},1);
             return;
         }
-        select.setEnabled(false); status.setText(hasTarget ? "Choose a new surface…" : "Checking the selected patch…");
+        commandPending = true;
+        select.setEnabled(false);
         action.set(hasTarget ? 2 : 1);
     }
     private void startCamera() {
@@ -134,8 +151,16 @@ public final class CameraActivity extends ComponentActivity implements SurfaceHo
                 androidx.camera.core.Camera camera = provider.bindToLifecycle(this,lens,stream);
                 analysis = stream;
                 camera.getCameraInfo().getCameraState().observe(this,state -> {
-                    if (state.getError()!=null && !closed) {
-                        select.setEnabled(false); status.setText("Camera unavailable. Check camera access or return to Demos.");
+                    if (closed || failed) return;
+                    if (state.getError()!=null) {
+                        cameraUnavailable=true;
+                        select.setEnabled(false); showStatus("Camera unavailable. Check camera access or return to Demos.");
+                    } else if (state.getType()==androidx.camera.core.CameraState.Type.OPEN && cameraUnavailable) {
+                        cameraUnavailable=false;
+                        if (hasFrame) {
+                            status.setVisibility(android.view.View.GONE);
+                            select.setEnabled(!commandPending);
+                        }
                     }
                 });
             } catch (Exception e) {
@@ -159,41 +184,54 @@ public final class CameraActivity extends ComponentActivity implements SurfaceHo
             int command=action.getAndSet(0);
             processLive(handle,rgba.getBuffer().slice(),image.getWidth(),image.getHeight(),rgba.getRowStride(),
                     rotation,w,h,bitmap,command,SystemClock.elapsedRealtime()/1000.,metrics);
-            present();
             long now=SystemClock.elapsedRealtime();
             if (!timestamps.isEmpty() && now-timestamps.getLast()>1500) timestamps.clear();
             timestamps.add(now); if (timestamps.size()>30) timestamps.removeFirst();
             int state=(int)metrics[1];
-            if (command!=0 || state!=lastState || now-lastUpdate>=350) {
-                double rate=(timestamps.size()-1)*1000./Math.max(1,now-timestamps.getFirst());
-                String line=String.format(Locale.US,"%.1f FPS     %.0f MiB RSS     %.0f inliers",rate,metrics[2],metrics[0]);
+            double rate=(timestamps.size()-1)*1000./Math.max(1,now-timestamps.getFirst());
+            String line=String.format(Locale.US,"%.1f FPS     %.0f MiB RSS     %.0f inliers",rate,metrics[2],metrics[0]);
+            present(STAGE[state],line);
+            if (command!=0 || state!=lastState) {
                 runOnUiThread(() -> {
-                    if (closed || failed || action.get()!=0) return;
-                    hasTarget=state>=2; select.setEnabled(true); select.setText(hasTarget ? "Choose another" : "Use surface");
-                    String[] messages={"Aim the box at a flat, textured surface.",
-                        "Too little matching detail. Try a patterned area.", "Surface found · XFeat",
-                        "Tracking surface · Optical flow", "Looking for your selected surface…"};
-                    status.setText(messages[state]); readouts.setText(line);
+                    if (closed || failed || (commandPending && command==0)) return;
+                    commandPending=false;
+                    hasFrame=true; hasTarget=state>=2;
+                    select.setEnabled(!cameraUnavailable); select.setText(hasTarget ? "Choose another" : "Use surface");
+                    if (!cameraUnavailable) status.setVisibility(android.view.View.GONE);
                 });
-                lastState=state; lastUpdate=now;
+                lastState=state;
             }
         } catch (RuntimeException e) {
             failed=true; android.util.Log.e("TargetStudio","Live tracking failed",e);
-            runOnUiThread(() -> { if (!closed) { select.setEnabled(false); status.setText("Camera frame unavailable. Return to Demos to retry."); } });
+            runOnUiThread(() -> { if (!closed) { select.setEnabled(false); showStatus("Camera frame unavailable. Return to Demos to retry."); } });
         } finally { image.close(); }
     }
-    private void present() {
+    private void drawLine(Canvas canvas,String text,float baseline,int color) {
+        textPaint.setColor(color);
+        textPaint.setTextSize(15*getResources().getDisplayMetrics().scaledDensity);
+        float available=Math.max(1,canvas.getWidth()-2*dp(4));
+        float width=textPaint.measureText(text);
+        if (width>available) textPaint.setTextSize(textPaint.getTextSize()*available/width);
+        canvas.drawText(text,dp(4),baseline,textPaint);
+    }
+
+    // The camera pixels and both readouts become visible in a single surface post.
+    private void present(String stage,String metricsLine) {
         synchronized (surfaceGate) {
             SurfaceHolder holder=preview.getHolder();
             if (!ready || closed || !holder.getSurface().isValid()) return;
             Canvas canvas=holder.lockCanvas(); if (canvas==null) return;
             try {
                 canvas.drawColor(0xff101a20);
-                float scale=Math.min(canvas.getWidth()/(float)bitmap.getWidth(),canvas.getHeight()/(float)bitmap.getHeight());
+                float band=Math.min(canvas.getHeight()/4f,Math.max(dp(26),22*getResources().getDisplayMetrics().scaledDensity));
+                float scale=Math.min(canvas.getWidth()/(float)bitmap.getWidth(),(canvas.getHeight()-2*band)/bitmap.getHeight());
                 float w=bitmap.getWidth()*scale,h=bitmap.getHeight()*scale;
                 float x=(canvas.getWidth()-w)/2,y=(canvas.getHeight()-h)/2;
                 canvas.drawBitmap(bitmap,null,new RectF(x,y,x+w,y+h),paint);
+                drawLine(canvas,stage,.76f*band,0xffa0e5cc);
+                drawLine(canvas,metricsLine,canvas.getHeight()-.24f*band,0xffd7e8e3);
             } finally { holder.unlockCanvasAndPost(canvas); }
+            frameDescription=stage+". "+metricsLine;
         }
     }
     @Override public void surfaceCreated(SurfaceHolder h) { ready=true; }
