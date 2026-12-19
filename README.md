@@ -1,6 +1,6 @@
 # Target Studio
 
-**[Build and install the Android camera preview (v1.1)](android/README.md)**
+**[Build and install the Android camera preview (v1.2)](android/README.md)**
 
 Open the APK on a 64-bit Android 7.0+ phone and launch **Target Studio**. Tap **Camera**, allow access, and aim the guide at a flat area with distinct details, such as a book cover. Tap **Use surface** to anchor the animated character to that patch. **Choose another** lets you replace it. Camera mode displays frame rate, process memory and the number of matching points supporting the current pose.
 
